@@ -1,0 +1,16 @@
+== Lab 12 check question 4: riscvtest_nops with ONE nop after the taken beq x4,x0,around
+golden model: sim/experiments/work\lab12: 41 instructions, 49 cycles, 0 stalls, 4 flushed, 16 events
+step 6:
+ERROR cycle 27: got   x5 <- 00000000
+                 expected x4 <- 00000001 in cycle 28
+ERROR cycle 28: got   x4 <- 00000001
+                 expected x7 <- 0000000c in cycle 31
+ERROR cycle 31: got   x7 <- 00000001
+                 expected x7 <- 00000007 in cycle 34
+ERROR cycle 34: got   x7 <- fffffffc
+                 expected x2 <- 00000007 in cycle 38
+ERROR cycle 36: got   M[96] <- fffffffc
+                 expected M[96] <- 00000007 in cycle 36
+ERROR cycle 38: got   x2 <- fffffffc
+                 expected x9 <- 00000012 in cycle 41
+FAIL sim/experiments/work\lab12 : 6 errors, 12 of 14 writes and 1 of 2 stores seen

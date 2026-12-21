@@ -1,0 +1,25 @@
+== Lab 1: flopenrc with ENABLE before CLEAR (a stalled register ignores clear)
+ok   reset     : rst=1 en=1 clr=0 d=aa | flopr=00 flopenr=00 floprc=00 flopenrc=00
+ok   load AA   : rst=0 en=1 clr=0 d=aa | flopr=aa flopenr=aa floprc=aa flopenrc=aa
+ok   stall     : rst=0 en=0 clr=0 d=55 | flopr=55 flopenr=aa floprc=55 flopenrc=aa
+ok   flush     : rst=0 en=1 clr=1 d=77 | flopr=77 flopenr=77 floprc=00 flopenrc=00
+ok   clr > en  : rst=0 en=0 clr=1 d=99 | flopr=99 flopenr=77 floprc=00 flopenrc=00
+ok   load 3C   : rst=0 en=1 clr=0 d=3c | flopr=3c flopenr=3c floprc=3c flopenrc=3c
+ok   async rst : rst=1 en=1 clr=0 d=3c | flopr=00 flopenr=00 floprc=00 flopenrc=00
+PASS tb_flops
+riscvtest       PASS sim/riscvtest : 16 events checked, last one in cycle 26
+riscvtest_nops  PASS sim/riscvtest_nops : 16 events checked, last one in cycle 47
+riscvtest_fwd   PASS sim/riscvtest_fwd : 16 events checked, last one in cycle 26
+riscvtest_br    PASS sim/riscvtest_br : 16 events checked, last one in cycle 26
+t1_forward      PASS sim/t1_forward : 14 events checked, last one in cycle 18
+t2_lwstall      PASS sim/t2_lwstall : 19 events checked, last one in cycle 29
+t3_branch       PASS sim/t3_branch : 18 events checked, last one in cycle 50
+random programs: 0 of 200 fail []
+board table of Lab 1 (tb_lab_tables) with the same register:
+--- LAB 1: d = SW5..0, en = SW8, clear = SW9; digits {d, flopenrc}, LEDR7..0 = floprc
+ok  en=1 clr=0 d=03, STEP (load)             digits 0303  LEDR9..0 1000000011
+ok  en=0 clr=0 d=05, STEP (stall)            digits 0503  LEDR9..0 0000000101
+ERROR en=0 clr=1 d=05, STEP (flush wins): digits 0503 LEDR 0100000000, expected 0500 0100000000
+ok  en=1 clr=0 d=3C, STEP (load)             digits 3c3c  LEDR9..0 1000111100
+ok  KEY0 reset                               digits 3c00  LEDR9..0 1000000000
+lab tables: 39 rows, 1 errors -> FAIL

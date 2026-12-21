@@ -1,0 +1,5 @@
+ERROR        x 1: shown 0000010c, expected 00000018
+ERROR        x 6: shown 0000000c, expected 00000018
+ERROR Mem word 0: shown 00000000, expected 00000015
+ERROR Mem word 1: shown 00000000, expected 00000006
+board run: 33 registers/words checked after 76 cycles (done LED = 0), 4 errors -> FAIL

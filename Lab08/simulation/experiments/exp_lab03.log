@@ -1,0 +1,16 @@
+== Lab 3 check question 1: slt = sum[31] (overflow correction removed)
+FAIL  slt max<min (ovf)   ALUControl=101 a=7fffffff b=80000000  result=00000001 zero=0 expected 00000000 1
+FAIL  slt min<max (ovf)   ALUControl=101 a=80000000 b=7fffffff  result=00000000 zero=1 expected 00000001 0
+FAIL f=101 a=72aff7e5 b=bbd27277 y=00000001 expected 00000000
+FAIL f=101 a=42d92f85 b=bc148878 y=00000001 expected 00000000
+FAIL f=101 a=7d3599fa b=937dbc26 y=00000001 expected 00000000
+FAIL f=101 a=6dcb69db b=a6fcde4d y=00000001 expected 00000000
+... 9 failing lines: the 2 directed overflow cases and 7 of the random vectors
+riscvtest       PASS sim/riscvtest : 16 events checked, last one in cycle 26
+riscvtest_nops  PASS sim/riscvtest_nops : 16 events checked, last one in cycle 47
+riscvtest_fwd   PASS sim/riscvtest_fwd : 16 events checked, last one in cycle 26
+riscvtest_br    PASS sim/riscvtest_br : 16 events checked, last one in cycle 26
+t1_forward      PASS sim/t1_forward : 14 events checked, last one in cycle 18
+t2_lwstall      PASS sim/t2_lwstall : 19 events checked, last one in cycle 29
+t3_branch       PASS sim/t3_branch : 18 events checked, last one in cycle 50
+textbook testbench: Simulation succeeded  (cycle 25)

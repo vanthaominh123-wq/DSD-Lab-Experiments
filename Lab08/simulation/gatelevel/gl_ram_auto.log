@@ -1,0 +1,88 @@
+press | HEX7..0 sel=101  sel=000  sel=001  | LEDR9..0   LEDG8..0  | FAE FBE FlE FlD StD MemW done
+   0  | 00000000 00000000 00000000 | 0000000000 000100000 |  00  00   0   0   0   0    0
+   1  | 00000001 00000004 00500113 | 0000000000 000100000 |  00  00   0   0   0   0    0
+   2  | 00000002 00000008 00c00193 | 0000000000 000100000 |  00  00   0   0   0   0    0
+   3  | 00000003 0000000c ff718393 | 0000000000 000100000 |  00  00   0   0   0   0    0
+   4  | 00000004 00000010 0023e233 | 0000000000 000100010 |  10  00   0   0   0   0    0
+   5  | 00000005 00000014 0041f2b3 | 0000000000 000100010 |  10  00   0   0   0   0    0
+   6  | 00000006 00000018 004282b3 | 0000000000 000101000 |  00  10   0   0   0   0    0
+   7  | 00000007 0000001c 02728863 | 0000000000 000100110 |  10  01   0   0   0   0    0
+   8  | 00000008 00000020 0041a233 | 0000000110 000100010 |  10  00   1   1   0   0    0
+ERROR press 8: hazard LEDs shown 00000046, expected 00000040
+   9  | 00000009 00000048 00000000 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 9: PCF shown 00000048, expected 00000024
+ERROR press 9: InstrD shown 00000000, expected 00020463
+  10  | 0000000a 0000004c 00910133 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 10: PCF shown 0000004c, expected 00000028
+ERROR press 10: InstrD shown 00910133, expected 00000293
+ERROR press 10: hazard LEDs shown 00000000, expected 00000046
+  11  | 0000000b 00000050 0221a023 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 11: PCF shown 00000050, expected 00000028
+ERROR press 11: InstrD shown 0221a023, expected 00000000
+  12  | 0000000c 00000054 00210063 | 0000000000 000101000 |  00  10   0   0   0   0    0
+ERROR press 12: PCF shown 00000054, expected 0000002c
+ERROR press 12: InstrD shown 00210063, expected 0023a233
+ERROR press 12: hazard LEDs shown 00000010, expected 00000000
+  13  | 0000000d 00000058 00000013 | 0100000110 000100101 |  01  01   1   1   0   1    0
+ERROR press 13: PCF shown 00000058, expected 00000030
+ERROR press 13: InstrD shown 00000013, expected 005203b3
+ERROR press 13: hazard LEDs shown 0000002e, expected 00000000
+ERROR press 13: MemWrite LED shown 00000001, expected 00000000
+  14  | 0000000e 00000050 00000000 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 14: PCF shown 00000050, expected 00000034
+ERROR press 14: InstrD shown 00000000, expected 402383b3
+ERROR press 14: hazard LEDs shown 00000000, expected 00000040
+  15  | 0000000f 00000054 00210063 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 15: PCF shown 00000054, expected 00000038
+ERROR press 15: InstrD shown 00210063, expected 0471aa23
+ERROR press 15: hazard LEDs shown 00000000, expected 00000040
+  16  | 00000010 00000058 00000013 | 0000000110 000100000 |  00  00   1   1   0   0    0
+ERROR press 16: PCF shown 00000058, expected 0000003c
+ERROR press 16: InstrD shown 00000013, expected 06002103
+ERROR press 16: hazard LEDs shown 00000006, expected 00000010
+  17  | 00000011 00000050 00000000 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 17: PCF shown 00000050, expected 00000040
+ERROR press 17: InstrD shown 00000000, expected 005104b3
+ERROR press 17: hazard LEDs shown 00000000, expected 00000005
+ERROR press 17: MemWrite LED shown 00000000, expected 00000001
+  18  | 00000012 00000054 00210063 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 18: PCF shown 00000054, expected 00000040
+ERROR press 18: InstrD shown 00210063, expected 005104b3
+  19  | 00000013 00000058 00000013 | 0000000110 000100000 |  00  00   1   1   0   0    0
+ERROR press 19: PCF shown 00000058, expected 00000044
+ERROR press 19: InstrD shown 00000013, expected 008001ef
+ERROR press 19: hazard LEDs shown 00000006, expected 00000020
+  20  | 00000014 00000050 00000000 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 20: PCF shown 00000050, expected 00000048
+ERROR press 20: InstrD shown 00000000, expected 00100113
+ERROR press 20: hazard LEDs shown 00000000, expected 00000006
+  21  | 00000015 00000054 00210063 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 21: PCF shown 00000054, expected 00000048
+ERROR press 21: InstrD shown 00210063, expected 00000000
+  22  | 00000016 00000058 00000013 | 0000000110 000100000 |  00  00   1   1   0   0    0
+ERROR press 22: PCF shown 00000058, expected 0000004c
+ERROR press 22: InstrD shown 00000013, expected 00910133
+ERROR press 22: hazard LEDs shown 00000006, expected 00000000
+  23  | 00000017 00000050 00000000 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 23: InstrD shown 00000000, expected 0221a023
+  24  | 00000018 00000054 00210063 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 24: hazard LEDs shown 00000000, expected 00000010
+  25  | 00000019 00000058 00000013 | 0000000110 000100000 |  00  00   1   1   0   0    0
+ERROR press 25: hazard LEDs shown 00000006, expected 0000002e
+ERROR press 25: MemWrite LED shown 00000000, expected 00000001
+  26  | 0000001a 00000050 00000000 | 0000000000 000100000 |  00  00   0   0   0   0    0
+ERROR press 26: done LEDR9 shown 00000000, expected 00000001
+ERROR press 26: done LEDG8 shown 00000000, expected 00000001
+x2       (sel 011, addr 00010) = 00000005
+ERROR press 27: x2 shown 00000005, expected 00000019
+x9       (sel 011, addr 01001) = 00000000
+ERROR press 27: x9 shown 00000000, expected 00000012
+x3       (sel 011, addr 00011) = 0000000c
+ERROR press 27: x3 shown 0000000c, expected 00000044
+Mem[100] (sel 100, addr 11001) = 00000000
+ERROR press 27: Mem[100] shown 00000000, expected 00000019
+Mem[96]  (sel 100, addr 11000) = 00000000
+ERROR press 27: Mem[96] shown 00000000, expected 00000007
+cycles   (sel 101)             = 27
+run mode (SW9 = 1): PCF = 00000058
+top_de2_115: 52 errors -> FAIL

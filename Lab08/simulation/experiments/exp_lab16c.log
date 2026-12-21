@@ -1,0 +1,9 @@
+== Lab 16 home exercise 4: program m16.s (branch offset +2048, target 0x804)
+beq word: 000000e3
+golden model: sim/experiments/work\lab16c: 6 instructions, 12 cycles, 0 stalls, 2 flushed, 4 events
+correct processor, 64-word imem (target 0x804 aliases to word 1):
+FAIL sim/experiments/work\lab16c : 0 errors, 1 of 2 writes and 0 of 2 stores seen
+correct processor, 1024-word imem:
+PASS sim/experiments/work\lab16c : 4 events checked, last one in cycle 10
+mutant M16, 1024-word imem:
+FAIL sim/experiments/work\lab16c : 0 errors, 1 of 2 writes and 0 of 2 stores seen

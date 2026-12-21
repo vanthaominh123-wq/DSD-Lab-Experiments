@@ -1,0 +1,12 @@
+== Lab 14 check question 3: lwStall only if RdE != 0
+against the ORIGINAL golden model (stalls also for lw x0):
+ERROR cycle 27: got   x13 <- 00000007
+                 expected x13 <- 00000007 in cycle 28
+ERROR cycle 27: got   M[56] <- 00000009
+                 expected M[56] <- 00000009 in cycle 28
+ERROR cycle 28: got   M[60] <- 0000000e
+                 expected M[60] <- 0000000e in cycle 29
+FAIL sim/t2_lwstall : 3 errors, 13 of 13 writes and 6 of 6 stores seen
+PASS sim/riscvtest : 16 events checked, last one in cycle 26
+golden model with the same rule: sim/experiments/work\lab14\t2: 22 instructions, 30 cycles, 4 stalls, 0 flushed, 19 events
+improved RTL against the improved model: PASS sim/experiments/work\lab14\t2 : 19 events checked, last one in cycle 28

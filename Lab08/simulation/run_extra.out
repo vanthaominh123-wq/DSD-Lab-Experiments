@@ -1,0 +1,263 @@
+=== 1. tb_lab_tables
+lab tables: 39 rows, 0 errors -> PASS
+=== 2. tb_top_de2_115 (step mode, 27 presses)
+sim/board_steps.hex: 27 lines
+top_de2_115: 0 errors -> PASS
+=== 3. tb_board_prog (run mode)
+sim/riscvtest/board_final.hex: 33 lines
+riscvtest: board run: 33 registers/words checked after 30 cycles (done LED = 1), 0 errors -> PASS
+sim/t1_forward/board_final.hex: 34 lines
+t1_forward: board run: 34 registers/words checked after 24 cycles (done LED = 0), 0 errors -> PASS
+sim/t2_lwstall/board_final.hex: 37 lines
+t2_lwstall: board run: 37 registers/words checked after 34 cycles (done LED = 0), 0 errors -> PASS
+sim/t3_branch/board_final.hex: 34 lines
+t3_branch: board run: 34 registers/words checked after 56 cycles (done LED = 0), 0 errors -> PASS
+sim/ext_t4_bne/board_final.hex: 33 lines
+ext_t4_bne: board run: 33 registers/words checked after 64 cycles (done LED = 0), 0 errors -> PASS
+sim/ext_t5_call/board_final.hex: 33 lines
+ext_t5_call: board run: 33 registers/words checked after 76 cycles (done LED = 0), 0 errors -> PASS
+sim/ext_t5_call/board_final.hex: 33 lines
+t5_call_on_base: board run: 33 registers/words checked after 76 cycles (done LED = 0), 4 errors -> FAIL
+(t5_call_on_base is the negative control: the base processor has no jalr, FAIL expected)
+=== 4. lint (iverilog -Wall) of the own tops
+lint done
+=== 5. experiments
+== Lab 1: flopenrc with ENABLE before CLEAR (a stalled register ignores clear)
+ok   reset     : rst=1 en=1 clr=0 d=aa | flopr=00 flopenr=00 floprc=00 flopenrc=00
+ok   load AA   : rst=0 en=1 clr=0 d=aa | flopr=aa flopenr=aa floprc=aa flopenrc=aa
+ok   stall     : rst=0 en=0 clr=0 d=55 | flopr=55 flopenr=aa floprc=55 flopenrc=aa
+ok   flush     : rst=0 en=1 clr=1 d=77 | flopr=77 flopenr=77 floprc=00 flopenrc=00
+ok   clr > en  : rst=0 en=0 clr=1 d=99 | flopr=99 flopenr=77 floprc=00 flopenrc=00
+ok   load 3C   : rst=0 en=1 clr=0 d=3c | flopr=3c flopenr=3c floprc=3c flopenrc=3c
+ok   async rst : rst=1 en=1 clr=0 d=3c | flopr=00 flopenr=00 floprc=00 flopenrc=00
+PASS tb_flops
+riscvtest       PASS sim/riscvtest : 16 events checked, last one in cycle 26
+riscvtest_nops  PASS sim/riscvtest_nops : 16 events checked, last one in cycle 47
+riscvtest_fwd   PASS sim/riscvtest_fwd : 16 events checked, last one in cycle 26
+riscvtest_br    PASS sim/riscvtest_br : 16 events checked, last one in cycle 26
+t1_forward      PASS sim/t1_forward : 14 events checked, last one in cycle 18
+t2_lwstall      PASS sim/t2_lwstall : 19 events checked, last one in cycle 29
+t3_branch       PASS sim/t3_branch : 18 events checked, last one in cycle 50
+random programs: 0 of 200 fail []
+board table of Lab 1 (tb_lab_tables) with the same register:
+--- LAB 1: d = SW5..0, en = SW8, clear = SW9; digits {d, flopenrc}, LEDR7..0 = floprc
+ok  en=1 clr=0 d=03, STEP (load)             digits 0303  LEDR9..0 1000000011
+ok  en=0 clr=0 d=05, STEP (stall)            digits 0503  LEDR9..0 0000000101
+ERROR en=0 clr=1 d=05, STEP (flush wins): digits 0503 LEDR 0100000000, expected 0500 0100000000
+ok  en=1 clr=0 d=3C, STEP (load)             digits 3c3c  LEDR9..0 1000111100
+ok  KEY0 reset                               digits 3c00  LEDR9..0 1000000000
+lab tables: 39 rows, 1 errors -> FAIL
+
+== Lab 3 check question 1: slt = sum[31] (overflow correction removed)
+FAIL  slt max<min (ovf)   ALUControl=101 a=7fffffff b=80000000  result=00000001 zero=0 expected 00000000 1
+FAIL  slt min<max (ovf)   ALUControl=101 a=80000000 b=7fffffff  result=00000000 zero=1 expected 00000001 0
+FAIL f=101 a=72aff7e5 b=bbd27277 y=00000001 expected 00000000
+FAIL f=101 a=42d92f85 b=bc148878 y=00000001 expected 00000000
+FAIL f=101 a=7d3599fa b=937dbc26 y=00000001 expected 00000000
+FAIL f=101 a=6dcb69db b=a6fcde4d y=00000001 expected 00000000
+... 9 failing lines: the 2 directed overflow cases and 7 of the random vectors
+riscvtest       PASS sim/riscvtest : 16 events checked, last one in cycle 26
+riscvtest_nops  PASS sim/riscvtest_nops : 16 events checked, last one in cycle 47
+riscvtest_fwd   PASS sim/riscvtest_fwd : 16 events checked, last one in cycle 26
+riscvtest_br    PASS sim/riscvtest_br : 16 events checked, last one in cycle 26
+t1_forward      PASS sim/t1_forward : 14 events checked, last one in cycle 18
+t2_lwstall      PASS sim/t2_lwstall : 19 events checked, last one in cycle 29
+t3_branch       PASS sim/t3_branch : 18 events checked, last one in cycle 50
+textbook testbench: Simulation succeeded  (cycle 25)
+
+== Lab 4 check question 1: register file written on the RISING edge
+ok    x0 reads 0 after a write to it (hard-wired) 00000000
+ok    rd1 = x5                                    05050505
+ok     rd2 = x31 (both ports read simultaneously) 1f1f1f1f
+     t=338000 first half : rd1(x9)
+ok   first half  (before falling edge), old value 09090909
+     t=342000 second half: rd1(x9)
+FAIL second half (after falling edge), new value  09090909 expected cafef00d
+FAIL x2
+FAIL x4
+FAIL x6
+FAIL x8
+FAIL x10
+FAIL x12
+FAIL x14
+FAIL x16
+FAIL x18
+FAIL x20
+FAIL x22
+FAIL x24
+FAIL x26
+FAIL x28
+FAIL x30
+     all 31 registers read back
+FAIL tb_regfile: 16 errors
+step 6 + posedge register file, riscvtest_nops:
+ERROR cycle 9: got   x7 <- xxxxxxxx
+                 expected x7 <- 00000003 in cycle 9
+ERROR cycle 12: got   x4 <- xxxxxxxX
+                 expected x4 <- 00000007 in cycle 12
+ERROR cycle 15: got   x5 <- 0000000X
+                 expected x5 <- 00000004 in cycle 15
+ERROR cycle 18: got   x5 <- xxxxxxxx
+                 expected x5 <- 0000000b in cycle 18
+ERROR cycle 22: got   x4 <- 0000000X
+                 expected x4 <- 00000000 in cycle 22
+FAIL sim/riscvtest_nops : 5 errors, 7 of 14 writes and 0 of 2 stores seen
+complete processor + posedge register file, riscvtest:
+ERROR cycle 8: got   x4 <- xxxxxxxX
+                 expected x4 <- 00000007 in cycle 8
+ERROR cycle 9: got   x5 <- xxxxxxxx
+                 expected x5 <- 00000004 in cycle 9
+ERROR cycle 10: got   x5 <- xxxxxxxx
+                 expected x5 <- 0000000b in cycle 10
+ERROR cycle 12: got   x4 <- 0000000X
+                 expected x4 <- 00000000 in cycle 12
+FAIL sim/riscvtest : 4 errors, 7 of 14 writes and 0 of 2 stores seen
+
+== Lab 5 check question 4 / Lab 16 C3: tb_controller extended with ZeroE = 0 for beq
+original design:
+beq in Execute with ZeroE=0: PCSrcE=0 (must be 0)
+FlushE=1 while jal in Decode: in Execute PCSrcE=0 ALUSrcE=0 (bubble)
+PASS tb_controller
+mutant M13 (PCSrcE = BranchE | JumpE):
+FAIL branch taken without Zero
+FlushE=1 while jal in Decode: in Execute PCSrcE=0 ALUSrcE=0 (bubble)
+FAIL tb_controller: 1 errors
+mutate.py again, with the extended tb_controller:
+     design error                                 unit tests      system tests
+M1   no forwarding from Memory (SrcA)             tb_hazard       riscvtest
+M2   forwarding priority W before M               tb_hazard       t1_forward
+M3   forwarding ignores the x0 check              tb_hazard       t1_forward
+M4   no forwarding on SrcB / WriteData            tb_hazard       riscvtest
+M5   no load-use stall                            tb_hazard       riscvtest
+M6   stall checks only Rs1D                       tb_hazard       t2_lwstall
+M7   FlushD missing                               tb_hazard       riscvtest
+M8   FlushE missing on branch                     tb_hazard       riscvtest
+M9   FlushE missing on stall                      tb_hazard       riscvtest
+M10  StallF missing                               tb_hazard       riscvtest
+M11  Decode register not stalled                  -- alive --     riscvtest
+M12  Execute control register never cleared       tb_controller   t2_lwstall
+M13  branch taken without Zero                    tb_controller   riscvtest
+M14  register file written on the rising edge     tb_regfile      riscvtest
+M15  slt without overflow correction              tb_alu          -- alive --
+M16  B-type immediate bit 11 lost                 tb_extend       -- alive --
+M17  jal writes the ALU result, not PC+4          -- alive --     riscvtest
+M18  sub decoded for I-type (RtypeSub = funct7b5) tb_decoders     riscvtest
+killed by unit tests: 16 of 18    killed by system tests: 16 of 18
+
+== Lab 12 check question 4: riscvtest_nops with ONE nop after the taken beq x4,x0,around
+golden model: sim/experiments/work\lab12: 41 instructions, 49 cycles, 0 stalls, 4 flushed, 16 events
+step 6:
+ERROR cycle 27: got   x5 <- 00000000
+                 expected x4 <- 00000001 in cycle 28
+ERROR cycle 28: got   x4 <- 00000001
+                 expected x7 <- 0000000c in cycle 31
+ERROR cycle 31: got   x7 <- 00000001
+                 expected x7 <- 00000007 in cycle 34
+ERROR cycle 34: got   x7 <- fffffffc
+                 expected x2 <- 00000007 in cycle 38
+ERROR cycle 36: got   M[96] <- fffffffc
+                 expected M[96] <- 00000007 in cycle 36
+ERROR cycle 38: got   x2 <- fffffffc
+                 expected x9 <- 00000012 in cycle 41
+FAIL sim/experiments/work\lab12 : 6 errors, 12 of 14 writes and 1 of 2 stores seen
+
+== Lab 14 check question 3: lwStall only if RdE != 0
+against the ORIGINAL golden model (stalls also for lw x0):
+ERROR cycle 27: got   x13 <- 00000007
+                 expected x13 <- 00000007 in cycle 28
+ERROR cycle 27: got   M[56] <- 00000009
+                 expected M[56] <- 00000009 in cycle 28
+ERROR cycle 28: got   M[60] <- 0000000e
+                 expected M[60] <- 0000000e in cycle 29
+FAIL sim/t2_lwstall : 3 errors, 13 of 13 writes and 6 of 6 stores seen
+PASS sim/riscvtest : 16 events checked, last one in cycle 26
+golden model with the same rule: sim/experiments/work\lab14\t2: 22 instructions, 30 cycles, 4 stalls, 0 flushed, 19 events
+improved RTL against the improved model: PASS sim/experiments/work\lab14\t2 : 19 events checked, last one in cycle 28
+
+== Lab 16 C1: no forwarding from the Memory stage to SrcA
+tb_top riscvtest:
+ERROR cycle 7: got   x7 <- xxxxxxxx
+                 expected x7 <- 00000003 in cycle 7
+ERROR cycle 8: got   x4 <- xxxxxxxX
+                 expected x4 <- 00000007 in cycle 8
+ERROR cycle 9: got   x5 <- 0000000X
+                 expected x5 <- 00000004 in cycle 9
+ERROR cycle 10: got   x5 <- xxxxxxxx
+                 expected x5 <- 0000000b in cycle 10
+ERROR cycle 12: got   x4 <- 0000000X
+                 expected x4 <- 00000000 in cycle 12
+FAIL sim/riscvtest : 5 errors, 7 of 14 writes and 0 of 2 stores seen
+tb_top t1_forward:
+ERROR cycle 6: got   x2 <- xxxxxxxx
+                 expected x2 <- 0000000f in cycle 6
+ERROR cycle 7: got   x3 <- xxxxxxxx
+                 expected x3 <- 00000019 in cycle 7
+ERROR cycle 8: got   x4 <- xxxxxxxx
+                 expected x4 <- 0000000f in cycle 8
+ERROR cycle 10: got   x1 <- 0000000c
+                 expected x1 <- 00000003 in cycle 10
+ERROR cycle 11: got   x5 <- 00000016
+                 expected x5 <- 00000006 in cycle 11
+ERROR cycle 12: got   x6 <- xxxxxxxx
+                 expected x6 <- 0000000f in cycle 12
+FAIL sim/t1_forward : 6 errors, 8 of 11 writes and 0 of 3 stores seen
+textbook testbench:
+TIMEOUT
+
+== Lab 16 C2: '| (Rs2D == RdE)' removed from the stall condition
+riscvtest       PASS sim/riscvtest : 16 events checked, last one in cycle 26
+riscvtest_nops  PASS sim/riscvtest_nops : 16 events checked, last one in cycle 47
+riscvtest_fwd   PASS sim/riscvtest_fwd : 16 events checked, last one in cycle 26
+riscvtest_br    PASS sim/riscvtest_br : 16 events checked, last one in cycle 26
+t1_forward      PASS sim/t1_forward : 14 events checked, last one in cycle 18
+t2_lwstall      FAIL sim/t2_lwstall : 6 errors, 11 of 13 writes and 4 of 6 stores seen
+t3_branch       PASS sim/t3_branch : 18 events checked, last one in cycle 50
+random programs: 85 of 200 fail (first: r001, r004, r005, r006, r007, r008, r013, r014)
+
+== Lab 16 home exercise 4: program m16.s (branch offset +2048, target 0x804)
+beq word: 000000e3
+golden model: sim/experiments/work\lab16c: 6 instructions, 12 cycles, 0 stalls, 2 flushed, 4 events
+correct processor, 64-word imem (target 0x804 aliases to word 1):
+FAIL sim/experiments/work\lab16c : 0 errors, 1 of 2 writes and 0 of 2 stores seen
+correct processor, 1024-word imem:
+PASS sim/experiments/work\lab16c : 4 events checked, last one in cycle 10
+mutant M16, 1024-word imem:
+FAIL sim/experiments/work\lab16c : 0 errors, 1 of 2 writes and 0 of 2 stores seen
+
+== Lab 18 check question 3: own decoder test of bne/jalr and two new mutants
+ok   lw     RegW=1 ImmSrc=00 ALUSrc=1 MemW=0 ResSrc=01 Br=0 J=0 ALUOp=00 ALUCtl=000
+ok   sw     RegW=0 ImmSrc=01 ALUSrc=1 MemW=1 ResSrc=00 Br=0 J=0 ALUOp=00 ALUCtl=000
+ok   add    RegW=1 ImmSrc=00 ALUSrc=0 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=000
+ok   sub    RegW=1 ImmSrc=00 ALUSrc=0 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=001
+ok   and    RegW=1 ImmSrc=00 ALUSrc=0 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=010
+ok   or     RegW=1 ImmSrc=00 ALUSrc=0 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=011
+ok   slt    RegW=1 ImmSrc=00 ALUSrc=0 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=101
+ok   beq    RegW=0 ImmSrc=10 ALUSrc=0 MemW=0 ResSrc=00 Br=1 J=0 ALUOp=01 ALUCtl=001
+ok   addi   RegW=1 ImmSrc=00 ALUSrc=1 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=000
+ok   addi*  RegW=1 ImmSrc=00 ALUSrc=1 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=000
+ok   andi   RegW=1 ImmSrc=00 ALUSrc=1 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=010
+ok   ori    RegW=1 ImmSrc=00 ALUSrc=1 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=011
+ok   slti   RegW=1 ImmSrc=00 ALUSrc=1 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=10 ALUCtl=101
+ok   jal    RegW=1 ImmSrc=11 ALUSrc=0 MemW=0 ResSrc=10 Br=0 J=1 ALUOp=00 ALUCtl=000
+ok   bubble RegW=0 ImmSrc=00 ALUSrc=0 MemW=0 ResSrc=00 Br=0 J=0 ALUOp=00 ALUCtl=000
+ok   bne    RegW=0 ImmSrc=10 ALUSrc=0 MemW=0 ResSrc=00 Br=1 J=0 ALUOp=01 ALUCtl=001
+ok   jalr   RegW=1 ImmSrc=00 ALUSrc=1 MemW=0 ResSrc=10 Br=0 J=1 ALUOp=00 ALUCtl=000
+PASS tb_decoders_ext
+extended processor: PASS sim/ext_riscvtest; PASS sim/ext_t1_forward; PASS sim/ext_t2_lwstall; PASS sim/ext_t3_branch; PASS sim/ext_t4_bne; PASS sim/ext_t5_call
+controller line: assign PCSrcE      = (BranchE & (ZeroE ^ BneE)) | JumpE;
+X1 bne treated as beq (funct3 ignored)              killed by: ext_t4_bne, ext_t5_call
+X2 jalr target = branch target (jalrmux missing)    killed by: ext_t5_call
+
+=== 6. waves and figures
+s6_nops: PASS sim/riscvtest_nops : 16 events checked, last one in cycle 47
+s6_riscvtest: FAIL sim/riscvtest : 5 errors, 7 of 14 writes and 0 of 2 stores seen
+s7_fwd: PASS sim/riscvtest_fwd : 16 events checked, last one in cycle 26
+s7_t1: PASS sim/t1_forward : 14 events checked, last one in cycle 18
+s7_br: FAIL sim/riscvtest_br : 4 errors, 14 of 14 writes and 2 of 2 stores seen
+s8_t2: PASS sim/t2_lwstall : 19 events checked, last one in cycle 29
+s8_riscvtest: FAIL sim/riscvtest : 6 errors, 12 of 14 writes and 1 of 2 stores seen
+top_riscvtest: PASS sim/riscvtest : 16 events checked, last one in cycle 26
+top_t3: PASS sim/t3_branch : 18 events checked, last one in cycle 50
+ext_t5: PASS sim/ext_t5_call : 33 events checked, last one in cycle 71
+top_riscvtest: PASS sim/riscvtest : 16 events checked, last one in cycle 26
+diagrams written

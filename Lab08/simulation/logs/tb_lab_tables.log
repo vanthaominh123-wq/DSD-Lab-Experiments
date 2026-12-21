@@ -1,0 +1,45 @@
+--- LAB 0: switches -> LEDR and digits
+ok  SW = 00 0000 1010                        digits 000a  LEDR9..0 0000001010
+ok  SW = 11 1111 1111                        digits 03ff  LEDR9..0 1111111111
+--- LAB 1: d = SW5..0, en = SW8, clear = SW9; digits {d, flopenrc}, LEDR7..0 = floprc
+ok  en=1 clr=0 d=03, STEP (load)             digits 0303  LEDR9..0 1000000011
+ok  en=0 clr=0 d=05, STEP (stall)            digits 0503  LEDR9..0 0000000101
+ok  en=0 clr=1 d=05, STEP (flush wins)       digits 0500  LEDR9..0 0100000000
+ok  en=1 clr=0 d=3C, STEP (load)             digits 3c3c  LEDR9..0 1000111100
+ok  KEY0 reset                               digits 3c00  LEDR9..0 1000000000
+--- LAB 2: SW5..2 = instruction, SW1..0 = ImmSrc; digits ImmExt[15:0], LEDR9 = sign
+ok  addi x2,x0,5                             digits 0005  LEDR9..0 0000000000
+ok  addi x7,x3,-9                            digits fff7  LEDR9..0 1000000000
+ok  lw x2,96(x0)                             digits 0060  LEDR9..0 0000000000
+ok  sw x7,84(x3)                             digits 0054  LEDR9..0 0000000000
+ok  sw x2,0x20(x3)                           digits 0020  LEDR9..0 0000000000
+ok  beq x5,x7,+48                            digits 0030  LEDR9..0 0000000000
+ok  beq x4,x0,+8                             digits 0008  LEDR9..0 0000000000
+ok  beq x2,x2,-4                             digits fffc  LEDR9..0 1000000000
+ok  jal x3,+8                                digits 0008  LEDR9..0 0000000000
+ok  jal x1,-8                                digits fff8  LEDR9..0 1000000000
+ok  beq x2,x2,-4 with ImmSrc 00 (wrong)      digits ffe2  LEDR9..0 1000000000
+--- LAB 3: a = SW2..0, b = SW5..3 (signed), ALUControl = SW8..6; LEDR9 = zero
+ok  000  3 + 2                               digits 0005  LEDR9..0 0000000101
+ok  001  3 - 3                               digits 0000  LEDR9..0 1000000000
+ok  001  1 - 3                               digits fffe  LEDR9..0 0000000110
+ok  101  -4 < 1 (slt)                        digits 0001  LEDR9..0 0000000001
+ok  101  1 < -4 (slt)                        digits 0000  LEDR9..0 1000000000
+ok  010  3 & -2                              digits 0002  LEDR9..0 0000000010
+ok  011  -3 | 2                              digits ffff  LEDR9..0 0000000111
+--- LAB 5: SW3..0 = instruction; LEDR9..1 = RegW ImmSrc ALUSrc MemW ResSrc Br J; digits {n,0,0,ALUControl}
+ok  instruction                              digits 0000  LEDR9..0 1001001000
+ok  instruction                              digits 1000  LEDR9..0 0011100000
+ok  instruction                              digits 2000  LEDR9..0 1000000000
+ok  instruction                              digits 3001  LEDR9..0 1000000000
+ok  instruction                              digits 4002  LEDR9..0 1000000000
+ok  instruction                              digits 5003  LEDR9..0 1000000000
+ok  instruction                              digits 6005  LEDR9..0 1000000000
+ok  instruction                              digits 7001  LEDR9..0 0100000100
+ok  instruction                              digits 8000  LEDR9..0 1001000000
+ok  instruction                              digits 9002  LEDR9..0 1001000000
+ok  instruction                              digits a003  LEDR9..0 1001000000
+ok  instruction                              digits b005  LEDR9..0 1001000000
+ok  instruction                              digits c000  LEDR9..0 1110010010
+ok  bubble (op 0000000)                      digits d000  LEDR9..0 0000000000
+lab tables: 39 rows, 0 errors -> PASS
