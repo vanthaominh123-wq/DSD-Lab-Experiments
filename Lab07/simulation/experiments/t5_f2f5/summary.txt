@@ -1,0 +1,1 @@
+instructions=13 cycles=19 stalls=1 flushes=1 CPI(incl. fill)=1.462

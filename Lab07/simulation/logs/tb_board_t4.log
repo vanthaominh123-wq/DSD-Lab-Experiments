@@ -1,0 +1,19 @@
+program sim/t4_program/prog.hex, stopped at cycle counter 110
+ok  R[1] = 00000020
+ok  R[2] = 00000009
+ok  R[3] = 00000006
+ok  R[4] = 00000006
+ok  R[5] = 00000032
+ok  R[6] = 00000019
+ok  R[7] = 00000038
+ok  R[8] = 00000009
+ok  R[9] = 00000000
+    Mem[0] = 00000032
+    Mem[4] = 00000019
+    Mem[32] = 00000007
+    Mem[36] = fffffffd
+    Mem[40] = 00000019
+    Mem[44] = 0000000c
+    Mem[52] = 00000009
+done LED stays off (program does not write 7 to address 84)
+board run: 9 registers checked, 0 errors -> PASS

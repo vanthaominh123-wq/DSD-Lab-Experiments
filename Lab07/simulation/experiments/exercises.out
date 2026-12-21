@@ -1,0 +1,67 @@
+== Lab 1: flopenrc with clear tested before en
+FAIL stall+clr: r=99 en=3c rc=00 enrc=00  expected 99 3c 00 3c
+FAIL tb_flops: 1 errors
+== Lab 2: signext replaced by zero extension
+FAIL backward offset -2: target=00040028 expected 00000028
+FAIL most negative offset: target=00040000 expected 00000000
+FAIL tb_misc: 2 errors
+== Lab 3: slt without the overflow correction
+FAIL f=111 a=7fffffff b=80000000 y=00000001 expected 00000000
+FAIL f=111 a=80000000 b=7fffffff y=00000000 expected 00000001
+FAIL f=111 a=d513d2aa b=72aff7e5 y=00000000 expected 00000001
+FAIL f=111 a=7a8c59f5 b=9ab48835 y=00000001 expected 00000000
+  failing vectors: 67
+== Lab 7: RegDst multiplexer inputs swapped
+FAIL tb_lab07_execute: 9 errors
+== Lab 8: register file written with WriteRegE instead of WriteRegW
+ex8_writerege: FAIL sim/nohazard : 20 errors  20 error lines
+ERROR cycle 9: got       $ 4 <- xxxxxxxx
+ERROR cycle 10: got       $ 5 <- xxxxxxxx
+ERROR cycle 11: got       $ 6 <- 0000000X
+== Lab 9: forwarding priority reversed (Writeback before Memory)
+ex9_priority_wfirst: FAIL sim/forward : 3 errors  3 error lines
+ERROR cycle 12: got       $ 6 <- 0000001e
+        expected cycle 12:  $ 6 <- 0000001f
+--
+ERROR cycle 16: got      M@ 64 <- 0000001e
+== Lab 10: loaduse.asm reordered by hand (check question 3)
+ex10_loaduse_orig: PASS sim/experiments/loaduse : 18 writes/stores checked  0 error lines
+ex10_loaduse_reorder: PASS sim/experiments/loaduse_reorder : 18 writes/stores checked  0 error lines
+  loaduse: instructions=20000 cycles=20008 stalls=4 flushes=0 CPI(incl. fill)=1.000
+  loaduse_reorder: instructions=20000 cycles=20007 stalls=3 flushes=0 CPI(incl. fill)=1.000
+  same final registers
+== Lab 11: own program (sum 1..10)
+ex11_myprog: PASS sim/experiments/myprog : 27 writes/stores checked  0 error lines
+instructions=48 cycles=75 stalls=12 flushes=11 CPI(incl. fill)=1.562
+== Lab 12 exercise 1: t5_f2f5.asm on the correct design
+ex12_t5_f2f5: PASS sim/experiments/t5_f2f5 : 10 writes/stores checked  0 error lines
+instructions=13 cycles=19 stalls=1 flushes=1 CPI(incl. fill)=1.462
+== Lab 12 exercises 1 + 2: fault injection with t5 and the new fault F10 (ForwardBD uses rsD)
+fault                                        mipstest forward loaduse t1_forward t2_lwstall t3_branch t4_program t5_f2f5
+none (correct design)                        pass pass pass pass pass pass pass pass
+F1 ForwardAE: Writeback before Memory        pass FAIL pass FAIL pass pass pass pass
+F2 no (rtE != 0) test in ForwardBE           pass pass pass FAIL pass pass pass FAIL
+F3 lwstall without MemtoRegE                 FAIL FAIL FAIL FAIL FAIL FAIL FAIL FAIL
+F4 no FlushE on a stall                      pass pass FAIL pass FAIL pass FAIL pass
+F5 branch stall ignores loads in Memory      pass pass pass pass FAIL pass pass FAIL
+F6 no ForwardAD                              FAIL pass pass pass pass FAIL FAIL pass
+F7 FlushD only for branches                  FAIL pass pass pass pass FAIL FAIL pass
+F8 register file writes on the rising edge   FAIL FAIL pass pass FAIL FAIL FAIL FAIL
+F9 flopenrc: clear has priority over enable  pass pass pass pass FAIL FAIL FAIL pass
+F10 ForwardBD uses rsD instead of rtD        FAIL pass pass pass pass FAIL FAIL pass
+== Lab 12 exercise 3: bne
+instructions=25 cycles=43 stalls=9 flushes=5 CPI(incl. fill)=1.720
+ex12_bne_on_original: FAIL sim/experiments/bne_test : 10 errors  10 error lines
+ex12_bne_test: PASS sim/experiments/bne_test : 16 writes/stores checked  0 error lines
+ex12_bne_reg_mipstest: PASS sim/mipstest : 13 writes/stores checked  0 error lines
+ex12_bne_reg_forward: PASS sim/forward : 13 writes/stores checked  0 error lines
+ex12_bne_reg_loaduse: PASS sim/loaduse : 18 writes/stores checked  0 error lines
+ex12_bne_reg_t1_forward: PASS sim/t1_forward : 14 writes/stores checked  0 error lines
+ex12_bne_reg_t2_lwstall: PASS sim/t2_lwstall : 18 writes/stores checked  0 error lines
+ex12_bne_reg_t3_branch: PASS sim/t3_branch : 19 writes/stores checked  0 error lines
+ex12_bne_reg_t4_program: PASS sim/t4_program : 52 writes/stores checked  0 error lines
+ex12_bne_reg_t5: PASS sim/experiments/t5_f2f5 : 10 writes/stores checked  0 error lines
+ex12_bne_reg_myprog: PASS sim/experiments/myprog : 27 writes/stores checked  0 error lines
+-- tb_decoders on the bne main decoder (bne is no longer an unsupported opcode)
+ok   nop    RegWrite=1 RegDst=1 ALUSrc=0 Branch=0 MemWrite=0 MemtoReg=0 Jump=0 ALUControl=010
+PASS tb_decoders

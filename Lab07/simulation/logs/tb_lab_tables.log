@@ -1,0 +1,29 @@
+ok  L0 sw=10 1010 0101           hex 02a5  led 1010100101
+ok  L1 reset                     hex 0000  led 0000000000
+ok  L1 load AA                   hex 00aa  led 0110101010
+ok  L1 stall (d=55)              hex 00aa  led 0010101010
+ok  L1 flush (d=77)              hex 0000  led 1100000000
+ok  L1 load 3C                   hex 003c  led 0100111100
+ok  L1 stall + clear (d=99)      hex 003c  led 1000111100
+ok  L1 async reset               hex 0000  led 0000000000
+ok  L2 a=3 b=5 s=00              hex 5303  led 0000000011
+ok  L2 a=3 b=5 s=01              hex 5305  led 0000000101
+ok  L2 a=3 b=5 s=10              hex 5308  led 0000001000
+ok  L2 a=9 b=9 s=10              hex 9912  led 1000010010
+ok  L2 a=F b=F s=11              hex ff1e  led 1000011110
+ok  L3 3 + 2                     hex 0005  led 0000000101
+ok  L3 3 - 3                     hex 0000  led 1000000000
+ok  L3 2 - (-3)                  hex 0005  led 0000000101
+ok  L3 slt(-8, 1)                hex 0001  led 0000000001
+ok  L3 6 and 3                   hex 0002  led 0000000010
+ok  L4 instruction 0             hex 0220  led 1100000010
+ok  L4 instruction 1             hex 1260  led 1100000110
+ok  L4 instruction 2             hex 2200  led 1100000000
+ok  L4 instruction 3             hex 3210  led 1100000001
+ok  L4 instruction 4             hex 4270  led 1100000111
+ok  L4 instruction 5             hex 5020  led 1010010010
+ok  L4 instruction 6             hex 6020  led 0010100010
+ok  L4 instruction 7             hex 7160  led 0001000110
+ok  L4 instruction 8             hex 8020  led 1010000010
+ok  L4 instruction 9             hex 9020  led 0000001010
+lab tables: 28 rows, 0 errors -> PASS

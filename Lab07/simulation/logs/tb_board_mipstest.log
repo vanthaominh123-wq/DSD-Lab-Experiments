@@ -1,0 +1,10 @@
+program fpga/mipstest.hex, stopped at cycle counter 30
+ok  R[2] = 00000007
+ok  R[3] = 0000000c
+ok  R[4] = 00000001
+ok  R[5] = 0000000b
+ok  R[7] = 00000007
+    Mem[80] = 00000007
+    Mem[84] = 00000007
+done LED (LEDR9) on at cycle counter 23
+board run: 5 registers checked, 0 errors -> PASS

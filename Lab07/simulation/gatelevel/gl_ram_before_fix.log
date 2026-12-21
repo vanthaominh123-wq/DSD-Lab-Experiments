@@ -1,0 +1,67 @@
+press | HEX7..0 sel=000  sel=001  | LEDR[3:0] LEDG[3:0] | LEDR9 done
+    0 | 00000000 00000000 |   0000      0000     |   0
+    1 | 00000004 20020005 |   0000      0000     |   0
+    2 | 00000008 2003000c |   0000      0000     |   0
+    3 | 0000000c 2067fff7 |   0000      0000     |   0
+    4 | 00000010 00e22025 |   0000      0010     |   0
+    5 | 00000014 00642824 |   0000      0010     |   0
+    6 | 00000018 00a42820 |   1000      1000     |   0
+    7 | 0000001c 10a7000a |   1011      0110     |   0
+    8 | 0000001c 10a7000a |   1100      0000     |   0
+ERROR hazard LEDs: shown 00000084 expected 00000080
+    9 | 00000044 00000000 |   0000      0001     |   0
+ERROR PCF: shown 00000044 expected 00000020
+ERROR InstrD: shown 00000000 expected 0064202a
+   10 | 00000048 ac020054 |   0000      0000     |   0
+ERROR PCF: shown 00000048 expected 00000024
+ERROR InstrD: shown ac020054 expected 10800001
+ERROR hazard LEDs: shown 00000000 expected 00000003
+   11 | 0000004c 08000012 |   0100      0000     |   0
+ERROR PCF: shown 0000004c expected 00000024
+ERROR InstrD: shown 08000012 expected 10800001
+ERROR hazard LEDs: shown 00000004 expected 00000084
+   12 | 00000048 00000000 |   0000      0000     |   0
+ERROR PCF: shown 00000048 expected 00000028
+ERROR hazard LEDs: shown 00000000 expected 00000008
+   13 | 0000004c 08000012 |   0100      0000     |   0
+ERROR PCF: shown 0000004c expected 0000002c
+ERROR InstrD: shown 08000012 expected 00e2202a
+ERROR hazard LEDs: shown 00000004 expected 00000000
+   14 | 00000048 00000000 |   0000      0000     |   0
+ERROR PCF: shown 00000048 expected 00000030
+ERROR InstrD: shown 00000000 expected 00853820
+   15 | 0000004c 08000012 |   0100      0000     |   0
+ERROR PCF: shown 0000004c expected 00000034
+ERROR InstrD: shown 08000012 expected 00e23822
+ERROR hazard LEDs: shown 00000004 expected 00000010
+   16 | 00000048 00000000 |   0000      0000     |   0
+ERROR PCF: shown 00000048 expected 00000038
+ERROR InstrD: shown 00000000 expected ac670044
+ERROR hazard LEDs: shown 00000000 expected 00000090
+   17 | 0000004c 08000012 |   0100      0000     |   0
+ERROR PCF: shown 0000004c expected 0000003c
+ERROR InstrD: shown 08000012 expected 8c020050
+ERROR hazard LEDs: shown 00000004 expected 00000040
+   18 | 00000048 00000000 |   0000      0000     |   0
+ERROR PCF: shown 00000048 expected 00000040
+ERROR InstrD: shown 00000000 expected 08000011
+ERROR hazard LEDs: shown 00000000 expected 00000004
+   19 | 0000004c 08000012 |   0100      0000     |   0
+ERROR PCF: shown 0000004c expected 00000044
+ERROR InstrD: shown 08000012 expected 00000000
+ERROR hazard LEDs: shown 00000004 expected 00000000
+   20 | 00000048 00000000 |   0000      0000     |   0
+ERROR InstrD: shown 00000000 expected ac020054
+   21 | 0000004c 08000012 |   0100      0000     |   0
+   22 | 00000048 00000000 |   0000      0000     |   0
+   23 | 0000004c 08000012 |   0100      0000     |   0
+   24 | 00000048 00000000 |   0000      0000     |   0
+   25 | 0000004c 08000012 |   0100      0000     |   0
+ERROR done LED off
+ERROR R[2]: shown 00000005 expected 00000007
+ERROR R[5]: shown 00000003 expected 0000000b
+ERROR R[7]: shown 00000003 expected 00000007
+ERROR Mem[80]: shown 00000000 expected 00000007
+ERROR Mem[84]: shown 00000005 expected 00000007
+R[2] = 00000007, Mem[84] via HEX = 7, cycles = 26, done LEDs on
+top_de2_115: 38 errors -> FAIL

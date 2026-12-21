@@ -1,0 +1,9 @@
+program sim/experiments/bne_test/prog.hex, stopped at cycle counter 50
+ok  R[1] = 0000000f
+ok  R[2] = 00000000
+ok  R[3] = 0000000f
+ok  R[4] = 00000007
+    Mem[60] = 0000000f
+    Mem[84] = 00000007
+done LED (LEDR9) on at cycle counter 41
+board run: 4 registers checked, 0 errors -> PASS
