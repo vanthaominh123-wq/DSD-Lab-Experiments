@@ -1,0 +1,101 @@
+Board test tables of the manual, simulated - student: Van Thao Minh, ID: EEEEIU22097
+T4 E1 row 1 | press KEY1 (reset) | expected 00000000 | simulated 00000000  ok
+T4 E1 row 2 | SW = 0x00400, no KEY0 | expected 00000000 | simulated 00000000  ok
+T4 E1 row 3 | press KEY0 | expected 00000400 | simulated 00000400  ok
+T4 E1 row 4 | SW = 0x3FFFF, wait | expected 00000400 | simulated 00000400  ok
+T4 E1 row 5 | press KEY0 | expected 0003FFFF | simulated 0003FFFF  ok
+T4 E1 row 6 | hold KEY0 (200 clocks): LEDG0 on | expected 0003FFFF | simulated 0003FFFF  ok
+T4 E1 row 7 | press KEY1 | expected 00000000 | simulated 00000000  ok
+T5 E2 row 1 | 5 + 7 = 12 (SW17 = 0) | expected 0507000C | simulated 0507000C  ok
+T5 E2 row 1 | 5 + 7 = 12 (SW17 = 1) | expected 05070000 | simulated 05070000  ok
+T5 E2 row 2 | 127 + 1 = 128 (SW17 = 0) | expected 7F010080 | simulated 7F010080  ok
+T5 E2 row 2 | 127 + 1 = 128 (SW17 = 1) | expected 7F010000 | simulated 7F010000  ok
+T5 E2 row 3 | -1 + 1 = 0 (SW17 = 0) | expected FF010000 | simulated FF010000  ok
+T5 E2 row 3 | -1 + 1 = 0 (SW17 = 1) | expected FF010000 | simulated FF010000  ok
+T5 E2 row 4 | -128 + -1 = -129 (SW17 = 0) | expected 80FFFF7F | simulated 80FFFF7F  ok
+T5 E2 row 4 | -128 + -1 = -129 (SW17 = 1) | expected 80FFFFFF | simulated 80FFFFFF  ok
+T5 E2 row 5 | 100 + 100 = 200 (SW17 = 0) | expected 646400C8 | simulated 646400C8  ok
+T5 E2 row 5 | 100 + 100 = 200 (SW17 = 1) | expected 64640000 | simulated 64640000  ok
+T5 E2 row 6 | -50 + 20 = -30 (SW17 = 0) | expected CE14FFE2 | simulated CE14FFE2  ok
+T5 E2 row 6 | -50 + 20 = -30 (SW17 = 1) | expected CE14FFFF | simulated CE14FFFF  ok
+T6 E3 row 1 | SW17 = 0, press KEY1 | expected 00000004 | simulated 00000004  ok
+T6 E3 row 2 | press KEY0 | expected 00040008 | simulated 00040008  ok
+T6 E3 row 3 | press KEY0 three times | expected 00100014 | simulated 00100014  ok
+T6 E3 row 4 | SW17 = 1 for 10 ticks (10 s), then 0 | expected 0038003C | simulated 0038003C  ok
+T6 E3 row 5 | press KEY1 | expected 00000004 | simulated 00000004  ok
+T9 E4 row 1 | SW5-0 = 000000 (0x00) | expected 20080020 | simulated 20080020  ok
+T9 E4 row 2 | SW5-0 = 000001 (0x04) | expected 20090037 | simulated 20090037  ok
+T9 E4 row 3 | SW5-0 = 000010 (0x08) | expected 01098024 | simulated 01098024  ok
+T9 E4 row 4 | SW5-0 = 000100 (0x10) | expected AC100004 | simulated AC100004  ok
+T9 E4 row 5 | SW5-0 = 001000 (0x20) | expected 12320009 | simulated 12320009  ok
+T9 E4 row 6 | SW5-0 = 001010 (0x28) | expected 32320048 | simulated 32320048  ok
+T9 E4 row 7 | SW5-0 = 001110 (0x38) | expected 0251A02A | simulated 0251A02A  ok
+T9 E4 row 8 | SW5-0 = 010001 (0x44) | expected 0800000E | simulated 0800000E  ok
+T9 E4 row 9 | SW5-0 = 011111 (0x7C) | expected 0800001F | simulated 0800001F  ok
+T9 E4 row 10 | SW5-0 = 101000 (0xA0) | expected 00000000 | simulated 00000000  ok
+T11 E5 row 1 | press KEY1 (HEX) | expected 20080020 | simulated 20080020  ok
+T11 E5 row 1 | press KEY1 (LEDR7-0, binary as hex) | expected       00 | simulated       00  ok
+T11 E5 row 2 | press KEY0 four times | expected AC100004 | simulated AC100004  ok
+T11 E5 row 2 | LEDR7-0 = 00010000 | expected       10 | simulated       10  ok
+T11 E5 row 3 | SW16 = 1 (shows pc) | expected 00000010 | simulated 00000010  ok
+T11 E5 row 4 | SW16 = 0, step to pc = 0x20 | expected 12320009 | simulated 12320009  ok
+T11 E5 row 5 | one more step: pc = 0x24 (no branch) | expected 00000024 | simulated 00000024  ok
+T11 E5 row 6 | run until pc = 0x100: instr | expected 20080020 | simulated 20080020  ok
+T11 E5 row 6 | run until pc = 0x100: pc | expected 00000100 | simulated 00000100  ok
+T13 E6 row 1 | 0005, SW17 = 0 | expected 00000005 | simulated 00000005  ok
+T13 E6 row 1 | 0005, SW17 = 1 | expected 00000014 | simulated 00000014  ok
+T13 E6 row 2 | 0044, SW17 = 0 | expected 00000044 | simulated 00000044  ok
+T13 E6 row 2 | 0044, SW17 = 1 | expected 00000110 | simulated 00000110  ok
+T13 E6 row 3 | 7FFF, SW17 = 0 | expected 00007FFF | simulated 00007FFF  ok
+T13 E6 row 3 | 7FFF, SW17 = 1 | expected 0001FFFC | simulated 0001FFFC  ok
+T13 E6 row 4 | 8000, SW17 = 0 | expected FFFF8000 | simulated FFFF8000  ok
+T13 E6 row 4 | 8000, SW17 = 1 | expected FFFE0000 | simulated FFFE0000  ok
+T13 E6 row 5 | FFF7, SW17 = 0 | expected FFFFFFF7 | simulated FFFFFFF7  ok
+T13 E6 row 5 | FFF7, SW17 = 1 | expected FFFFFFDC | simulated FFFFFFDC  ok
+T13 E6 row 6 | 0009, SW17 = 0 | expected 00000009 | simulated 00000009  ok
+T13 E6 row 6 | 0009, SW17 = 1 | expected 00000024 | simulated 00000024  ok
+T14 E7 row 1 | A=1 B=0 data 07, KEY0 | expected 00070000 | simulated 00070000  ok
+T14 E7 row 2 | A=2 B=0 data 08, KEY0 | expected 00080000 | simulated 00080000  ok
+T14 E7 row 3 | A=3 B=0 data 09, KEY0 | expected 00090000 | simulated 00090000  ok
+T14 E7 row 4 | A=4 B=0 data 0A, KEY0 | expected 000A0000 | simulated 000A0000  ok
+T14 E7 row 5 | A=5 B=0 data 0B, KEY0 | expected 000B0000 | simulated 000B0000  ok
+T14 E7 row 6 | A=1 B=5, no key | expected 0007000B | simulated 0007000B  ok
+T14 E7 row 7 | A=3 B=4, no key | expected 0009000A | simulated 0009000A  ok
+T14 E7 row 8 | A=5 B=5, no key | expected 000B000B | simulated 000B000B  ok
+T14 E7 row 9 | A=0 B=3 data FF, KEY0 | expected 00000009 | simulated 00000009  ok
+T14 E7 row 10 | A=31 B=1 data 5A, KEY0 | expected 005A0007 | simulated 005A0007  ok
+T16 E8 row 1 | add 8, 2 | expected 0000000A | simulated 0000000A  ok
+T16 E8 row 2 | sub 8, 2 | expected 00000006 | simulated 00000006  ok
+T16 E8 row 3 | and 8, 2 (zero = 1) | expected 00000000 | simulated 00000000  ok
+T16 E8 row 4 | or 8, 2 | expected 0000000A | simulated 0000000A  ok
+T16 E8 row 5 | slt 8, 2 (zero = 1) | expected 00000000 | simulated 00000000  ok
+T16 E8 row 6 | slt 2, 8 | expected 00000001 | simulated 00000001  ok
+T16 E8 row 7 | sub 8, 8 (zero = 1) | expected 00000000 | simulated 00000000  ok
+T16 E8 row 8 | slt -5, 3 | expected 00000001 | simulated 00000001  ok
+T16 E8 row 9 | slt 3, -5 (zero = 1) | expected 00000000 | simulated 00000000  ok
+T16 E8 row 10 | add 63, 63 | expected 0000007E | simulated 0000007E  ok
+T16 E8 row 11 | sub -64, 63 | expected FFFFFF81 | simulated FFFFFF81  ok
+T17 E9 row 1 | word 1, no key | expected 00000000 | simulated 00000000  ok
+T17 E9 row 2 | SW17=1 word 1 data 37, KEY0 | expected 00000037 | simulated 00000037  ok
+T17 E9 row 3 | SW17=1 word 2 data 20, KEY0 | expected 00000020 | simulated 00000020  ok
+T17 E9 row 4 | SW17=0 word 1 data 99, KEY0 | expected 00000037 | simulated 00000037  ok
+T17 E9 row 5 | SW17=1 word 63 data AB, KEY0 | expected 000000AB | simulated 000000AB  ok
+T17 E9 row 6 | word 2, no key | expected 00000020 | simulated 00000020  ok
+T18 E10 row 1 | li $t0, 32 (KEY2): HEX7-4 | expected     0020 | simulated     0020  ok
+T18 E10 row 2 | li $t1, 55 (KEY2): HEX7-4 | expected     0037 | simulated     0037  ok
+T18 E10 row 3 | and $s0,$t0,$t1 before: HEX3-0 | expected     0020 | simulated     0020  ok
+T18 E10 row 3 | and $s0,$t0,$t1 after: HEX7-4 | expected     0020 | simulated     0020  ok
+T18 E10 row 4 | or  $s0,$t0,$t1 before: HEX3-0 | expected     0037 | simulated     0037  ok
+T18 E10 row 4 | or  $s0,$t0,$t1 after: HEX7-4 | expected     0037 | simulated     0037  ok
+T18 E10 row 5 | add $s1,$t0,$t1 before: HEX3-0 | expected     0057 | simulated     0057  ok
+T18 E10 row 5 | add $s1,$t0,$t1 after: HEX7-4 | expected     0057 | simulated     0057  ok
+T18 E10 row 6 | sub $s2,$t0,$t1 before: HEX3-0 | expected     FFE9 | simulated     FFE9  ok
+T18 E10 row 6 | sub $s2,$t0,$t1 after: HEX7-4 | expected     FFE9 | simulated     FFE9  ok
+T18 E10 row 7 | slt $s4,$s2,$s1 before: HEX3-0 | expected     0001 | simulated     0001  ok
+T18 E10 row 7 | slt $s4,$s2,$s1 after: HEX7-4 | expected     0001 | simulated     0001  ok
+T18 E10 row 8 | slt $s4,$s1,$s2 before: HEX3-0 | expected     0000 | simulated     0000  ok
+T18 E10 row 8 | slt $s4,$s1,$s2 after: HEX7-4 (LEDG0=1) | expected     0000 | simulated     0000  ok
+T18 E10 row 9 | add $zero,$t0,$t1 before: HEX3-0 | expected     0057 | simulated     0057  ok
+T18 E10 row 9 | add $zero,$t0,$t1 after: HEX7-4 | expected     0000 | simulated     0000  ok
+board tables: 0 errors -> PASS
+tb/tb_board_tables.v:168: $finish called at 17510000 (1ps)

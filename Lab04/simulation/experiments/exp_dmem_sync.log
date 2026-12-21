@@ -1,0 +1,5 @@
+write cycle  : a=4 we=1 -> rd = 0 (old data, read-first)
+address 8    : rd = 0 (still 0, not written)
+address -> 4 : rd = 0 immediately (no clock yet: rd is a register)
+one clock later: rd = 55
+dmem_sync: 0 errors -> PASS

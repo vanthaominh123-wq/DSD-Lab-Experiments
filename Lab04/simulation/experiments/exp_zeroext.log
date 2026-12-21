@@ -1,0 +1,7 @@
+imm=0048 sign-ext  ext=00000048  andi $s2,$s1(=55) -> 00000000 (0)        ok
+imm=0048 zero-ext  ext=00000048  andi $s2,$s1(=55) -> 00000000 (0)        ok
+imm=8048 sign-ext  ext=ffff8048  andi $s2,$s1(=55) -> 00000000 (0)        ok
+imm=8048 zero-ext  ext=00008048  andi $s2,$s1(=55) -> 00000000 (0)        ok
+imm=8048 sign-ext  ext=ffff8048  andi $s2,$s1(=4294901815) -> ffff0000 (4294901760)        ok
+imm=8048 zero-ext  ext=00008048  andi $s2,$s1(=4294901815) -> 00000000 (0)        ok
+zeroext/andi: 0 errors -> PASS
