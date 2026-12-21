@@ -1,0 +1,80 @@
+----------------
+; Command Info ;
+----------------
+Report Path: Found 1 paths. Longest delay is 21.512 
+
+Tcl Command:
+    report_path -file alu_path.txt -panel_name crit -from [get_ports {SW*}] -to [get_ports {HEX* LED*}] -npaths 1
+
+Options:
+    -from [get_ports {SW*}] 
+    -to [get_ports {HEX* LED*}] 
+    -npaths 1 
+    -panel_name "crit" 
+    -file_name "alu_path.txt" 
+
+Delay Model:
+    Slow 1200mV 85C Model
+
++------------------------------+
+; Summary of Paths             ;
++--------+-----------+---------+
+; Delay  ; From Node ; To Node ;
++--------+-----------+---------+
+; 21.512 ; SW[6]     ; HEX0[5] ;
++--------+-----------+---------+
+
+Path #1: Delay is 21.512
+===============================================================================
++---------------------+
+; Path Summary        ;
++-----------+---------+
+; Property  ; Value   ;
++-----------+---------+
+; From Node ; SW[6]   ;
+; To Node   ; HEX0[5] ;
+; Delay     ; 21.512  ;
++-----------+---------+
+
++------------------------------------------------------------------------------------+
+; Statistics                                                                         ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Property               ; Value  ; Count ; Total Delay ; % of Total ; Min   ; Max   ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+; Data Delay             ; 21.512 ;       ;             ;            ;       ;       ;
+; Number of Logic Levels ;        ; 7     ;             ;            ;       ;       ;
+; Physical Delays        ;        ;       ;             ;            ;       ;       ;
+;  IC                    ;        ; 9     ; 13.971      ; 65         ; 0.000 ; 5.621 ;
+;  Cell                  ;        ; 10    ; 7.541       ; 35         ; 0.000 ; 4.201 ;
++------------------------+--------+-------+-------------+------------+-------+-------+
+Note: Negative delays are omitted from totals when calculating percentages
+
++--------------------------------------------------------------------------------------+
+; Data Arrival Path                                                                    ;
++----------+---------+----+------+--------+---------------------+----------------------+
+; Total    ; Incr    ; RF ; Type ; Fanout ; Location            ; Element              ;
++----------+---------+----+------+--------+---------------------+----------------------+
+; 21.512   ; 21.512  ;    ;      ;        ;                     ; data path            ;
+;   0.000  ;   0.000 ;    ;      ; 1      ; PIN_AD26            ; SW[6]                ;
+;   0.000  ;   0.000 ; FF ; IC   ; 1      ; IOIBUF_X115_Y10_N1  ; SW[6]~input|i        ;
+;   0.806  ;   0.806 ; FF ; CELL ; 12     ; IOIBUF_X115_Y10_N1  ; SW[6]~input|o        ;
+;   5.316  ;   4.510 ; FF ; IC   ; 2      ; LCCOMB_X109_Y18_N10 ; u_alu|Add0~4|datab   ;
+;   5.669  ;   0.353 ; FF ; CELL ; 1      ; LCCOMB_X109_Y18_N10 ; u_alu|Add0~4|cout    ;
+;   5.669  ;   0.000 ; FF ; IC   ; 2      ; LCCOMB_X109_Y18_N12 ; u_alu|Add0~6|cin     ;
+;   6.103  ;   0.434 ; FF ; CELL ; 2      ; LCCOMB_X109_Y18_N12 ; u_alu|Add0~6|combout ;
+;   7.827  ;   1.724 ; FF ; IC   ; 1      ; LCCOMB_X89_Y15_N26  ; u_alu|Mux0~1|datac   ;
+;   8.107  ;   0.280 ; FF ; CELL ; 1      ; LCCOMB_X89_Y15_N26  ; u_alu|Mux0~1|combout ;
+;   8.343  ;   0.236 ; FF ; IC   ; 1      ; LCCOMB_X89_Y15_N28  ; u_alu|Mux0~2|datac   ;
+;   8.623  ;   0.280 ; FF ; CELL ; 2      ; LCCOMB_X89_Y15_N28  ; u_alu|Mux0~2|combout ;
+;   8.908  ;   0.285 ; FF ; IC   ; 1      ; LCCOMB_X89_Y15_N18  ; u_alu|Mux0~3|datab   ;
+;   9.297  ;   0.389 ; FR ; CELL ; 1      ; LCCOMB_X89_Y15_N18  ; u_alu|Mux0~3|combout ;
+;   9.536  ;   0.239 ; RR ; IC   ; 1      ; LCCOMB_X89_Y15_N12  ; u_alu|Mux0~4|datab   ;
+;   9.938  ;   0.402 ; RR ; CELL ; 9      ; LCCOMB_X89_Y15_N12  ; u_alu|Mux0~4|combout ;
+;   15.559 ;   5.621 ; RR ; IC   ; 1      ; LCCOMB_X109_Y62_N12 ; h0|WideOr1~0|dataa   ;
+;   15.955 ;   0.396 ; RF ; CELL ; 1      ; LCCOMB_X109_Y62_N12 ; h0|WideOr1~0|combout ;
+;   17.311 ;   1.356 ; FF ; IC   ; 1      ; IOOBUF_X115_Y67_N16 ; HEX0[5]~output|i     ;
+;   21.512 ;   4.201 ; FF ; CELL ; 1      ; IOOBUF_X115_Y67_N16 ; HEX0[5]~output|o     ;
+;   21.512 ;   0.000 ; FF ; CELL ; 0      ; PIN_J22             ; HEX0[5]              ;
++----------+---------+----+------+--------+---------------------+----------------------+
+
+
