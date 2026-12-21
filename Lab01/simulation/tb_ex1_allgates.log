@@ -1,0 +1,8 @@
+VCD info: dumpfile tb_ex1_allgates.vcd opened for output.
+H,a,b,AND,OR,NOT,NAND,NOR,XOR,XNOR
+V,10000,0,0,0,0,1,1,1,0,1
+V,20000,0,1,0,1,1,1,0,1,0
+V,30000,1,0,0,1,0,1,0,1,0
+V,40000,1,1,1,1,0,0,0,0,1
+RESULT ex1 PASS  vectors=4  errors=0
+../tb/tb_ex1_allgates.v:30: $finish called at 50000 (1ps)

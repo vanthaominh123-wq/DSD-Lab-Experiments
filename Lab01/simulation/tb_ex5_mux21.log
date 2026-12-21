@@ -1,0 +1,12 @@
+VCD info: dumpfile tb_ex5_mux21.vcd opened for output.
+H,sel,i1,i0,y
+V,10000,0,0,0,0
+V,20000,0,0,1,1
+V,30000,0,1,0,0
+V,40000,0,1,1,1
+V,50000,1,0,0,0
+V,60000,1,0,1,0
+V,70000,1,1,0,1
+V,80000,1,1,1,1
+RESULT ex5 PASS  vectors=8  errors=0
+../tb/tb_ex5_mux21.v:28: $finish called at 90000 (1ps)

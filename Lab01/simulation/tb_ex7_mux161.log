@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_ex7_mux161.vcd opened for output.
+H,in,s,y
+V,10000,a5c3,0,1
+V,20000,a5c3,1,1
+V,30000,a5c3,2,0
+V,40000,a5c3,3,0
+V,50000,a5c3,4,0
+V,60000,a5c3,5,0
+V,70000,a5c3,6,1
+V,80000,a5c3,7,1
+V,90000,a5c3,8,1
+V,100000,a5c3,9,0
+V,110000,a5c3,10,1
+V,120000,a5c3,11,0
+V,130000,a5c3,12,0
+V,140000,a5c3,13,1
+V,150000,a5c3,14,0
+V,160000,a5c3,15,1
+RESULT ex7 PASS  vectors=1552  errors=0
+../tb/tb_ex7_mux161.v:49: $finish called at 15530000 (1ps)

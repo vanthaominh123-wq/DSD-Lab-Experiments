@@ -1,0 +1,8 @@
+VCD info: dumpfile tb_ex2_half_adder.vcd opened for output.
+H,a,b,Cout,S
+V,10000,0,0,0,0
+V,20000,0,1,0,1
+V,30000,1,0,0,1
+V,40000,1,1,1,0
+RESULT ex2 PASS  vectors=4  errors=0
+../tb/tb_ex2_half_adder.v:27: $finish called at 50000 (1ps)
