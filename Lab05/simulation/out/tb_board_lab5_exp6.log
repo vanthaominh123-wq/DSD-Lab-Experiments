@@ -1,0 +1,9 @@
+VCD info: dumpfile board_lab5.vcd opened for output.
+--- Experiment 6 on the board: PROG1 = test_ext.dat ---
+ok    halted LED: HEX = 00000001
+ok    mem word 21 (address 84): HEX = 0000000f
+ok    mem word 22 (address 88): HEX = 000080f1
+ok    $t0 = R[8]: HEX = 00008001
+ok    memfile PASS LED with the exp6 processor: HEX = 00000001
+board tables: 0 errors -> PASS
+tb/tb_board_lab5.v:138: $finish called at 2110000 (1ps)

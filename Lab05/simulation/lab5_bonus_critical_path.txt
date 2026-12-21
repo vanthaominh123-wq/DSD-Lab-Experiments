@@ -1,0 +1,5 @@
+slack 0.525  data delay 19.798  mips:cpu|datapath:dp|flopenr:pcreg|q[3] -> mips:cpu|datapath:dp|regfile:rf|rf[29][2]
+slack 0.538  data delay 19.785  mips:cpu|datapath:dp|flopenr:pcreg|q[3] -> mips:cpu|datapath:dp|regfile:rf|rf[29][2]
+slack 0.556  data delay 19.800  mips:cpu|datapath:dp|flopenr:pcreg|q[3] -> mips:cpu|datapath:dp|regfile:rf|rf[17][2]
+slack 0.564  data delay 19.757  mips:cpu|datapath:dp|flopenr:pcreg|q[4] -> mips:cpu|datapath:dp|regfile:rf|rf[29][2]
+slack 0.569  data delay 19.787  mips:cpu|datapath:dp|flopenr:pcreg|q[3] -> mips:cpu|datapath:dp|regfile:rf|rf[17][2]

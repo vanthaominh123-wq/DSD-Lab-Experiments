@@ -1,0 +1,13 @@
+VCD info: dumpfile board_lab5.vcd opened for output.
+--- bonus processor on the board: PROG1 = bonus.dat (lui, ori, andi, slti, jal, jr) ---
+ok    halted LED: HEX = 00000001
+ok    $s0 = R[16] (lui + ori): HEX = 12345678
+ok    $ra = R[31] (second jal): HEX = 00000034
+ok    mem word 0 = sum(5): HEX = 0000000f
+ok    mem word 1 = sum(10): HEX = 00000037
+ok    mem word 2 = $s0: HEX = 12345678
+ok    mem word 3 = andi result: HEX = 00005070
+ok    mem word 4 = slti + slti: HEX = 00000002
+ok    memfile PASS LED with the bonus processor: HEX = 00000001
+board tables: 0 errors -> PASS
+tb/tb_board_lab5.v:138: $finish called at 4710000 (1ps)

@@ -1,0 +1,73 @@
+bonus: 85 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $2 = 00000037
+  $8 = 00005600
+  $9 = 00005070
+  $10 = 00000001
+  $12 = fffffffb
+  $13 = 00000001
+  $14 = 00000002
+  $16 = 12345678
+  $31 = 00000034
+prog_b_alu: 11 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $8 = 00000020
+  $9 = 00000037
+  $16 = 00000020
+  $17 = 00000037
+  $18 = 00000057
+  $19 = ffffffe9
+  $20 = 00000001
+  $22 = ffffffe0
+  $23 = 00000037
+prog_c_mem: 11 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $8 = 00000070
+  $16 = 00000021
+  $17 = 00000021
+  $18 = 00000063
+  $19 = 00000021
+  $20 = 00000063
+  $21 = 00000084
+prog_d_branch: 46 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $8 = 00000037
+  $9 = 0000000b
+  $10 = 0000000b
+memfile: 16 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $2 = 00000007
+  $3 = 0000000c
+  $4 = 00000001
+  $5 = 0000000b
+  $7 = 00000007
+fib: 119 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $8 = 000003db
+  $9 = 0000063d
+  $10 = 0000063d
+  $11 = 00000040
+  $12 = 00000040
+  $16 = 000003db
+test_ext: 22 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $8 = 00008001
+  $9 = 000080f1
+  $11 = 0000000f
+lab6_prog1: 11 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $17 = 00000033
+  $18 = 00000055
+  $19 = 00000022
+  $20 = 00000077
+  $21 = 00000077
+  $22 = 00000033
+  $30 = 00000010
+lab6_prog2: 9 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $17 = 00000033
+  $18 = 00000055
+  $19 = 00000022
+  $20 = 00000077
+  $21 = 00000077
+  $22 = 00000033

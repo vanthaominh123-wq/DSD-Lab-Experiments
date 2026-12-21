@@ -1,0 +1,5 @@
+ERROR #14: ctl=111 a=80000000 b=7fffffff -> 00000000 z=1 (expected 00000001 z=0)
+ERROR #15: ctl=111 a=7fffffff b=80000000 -> 00000001 z=0 (expected 00000000 z=1)
+alu: 16 vectors, 2 errors -> FAIL
+memfile: 16 instructions checked, 0 errors -> PASS
+fib: 119 instructions checked, 0 errors -> PASS

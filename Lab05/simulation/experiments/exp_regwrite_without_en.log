@@ -1,0 +1,40 @@
+--- Table 22: single step through memfile (SW15-13 = 000 shows the PC) ---
+ok    step  0: PC = 00 instr = 20020005  LEDR11-9 = 010  LEDR8-0 = 000000101  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step  1: PC = 04 instr = 2003000c  LEDR11-9 = 010  LEDR8-0 = 000000101  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step  2: PC = 08 instr = 2067fff7  LEDR11-9 = 010  LEDR8-0 = 000000101  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step  3: PC = 0c instr = 00e22025  LEDR11-9 = 001  LEDR8-0 = 000000011  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step  4: PC = 10 instr = 00642824  LEDR11-9 = 000  LEDR8-0 = 000000011  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step  5: PC = 14 instr = 00a42820  LEDR11-9 = 010  LEDR8-0 = 000000011  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step  6: PC = 18 instr = 10a7000a  LEDR11-9 = 110  LEDR8-0 = 000100000  LEDG2 RegW = 0 LEDG1 MemW = 0
+ok    step  7: PC = 1c instr = 0064202a  LEDR11-9 = 111  LEDR8-0 = 010000011  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step  8: PC = 20 instr = 10800001  LEDR11-9 = 110  LEDR8-0 = 110100000  LEDG2 RegW = 0 LEDG1 MemW = 0
+ok    step  9: PC = 28 instr = 00e2202a  LEDR11-9 = 111  LEDR8-0 = 000000011  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step 10: PC = 2c instr = 00853820  LEDR11-9 = 010  LEDR8-0 = 000000011  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step 11: PC = 30 instr = 00e23822  LEDR11-9 = 110  LEDR8-0 = 000000011  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step 12: PC = 34 instr = ac670044  LEDR11-9 = 010  LEDR8-0 = 000001100  LEDG2 RegW = 0 LEDG1 MemW = 1
+ok    step 13: PC = 38 instr = 8c020050  LEDR11-9 = 010  LEDR8-0 = 000010101  LEDG2 RegW = 1 LEDG1 MemW = 0
+ok    step 14: PC = 3c instr = 08000011  LEDR11-9 = 010  LEDR8-0 = 011000000  LEDG2 RegW = 0 LEDG1 MemW = 0
+ok    step 15: PC = 44 instr = ac020054  LEDR11-9 = 010  LEDR8-0 = 000001100  LEDG2 RegW = 0 LEDG1 MemW = 1
+ERROR LEDG0 PASS after the last step: HEX = 00000000, expected 00000001
+ERROR mem word 21 (address 84): HEX = 0000001b, expected 00000007
+ERROR R[2]: HEX = 0000001b, expected 00000007
+ok    R[3]: HEX = 0000000c
+ok    R[4]: HEX = 00000001
+ERROR R[5]: HEX = 00000051, expected 0000000b
+ERROR R[7]: HEX = 0000001b, expected 00000007
+ok    instruction count: HEX = 00000010
+--- after 0x44: the empty words (0x00000000 = sll $0, $0, 0) ---
+info  step 16: PC = 00000048 instr = 00000000 RegW = 1 RegDst = 1 MemW = 0 ALUCtl = xxx  regs of memfile kept ($2=7 $5=11 $7=7): 0
+info  step 17: PC = 0000004c instr = 00000000 RegW = 1 RegDst = 1 MemW = 0 ALUCtl = xxx  regs of memfile kept ($2=7 $5=11 $7=7): 0
+info  step 62: PC = 00000100 instr = 20020005 RegW = 1 RegDst = 0 MemW = 0 ALUCtl = 010  regs of memfile kept ($2=7 $5=11 $7=7): 0
+info  step 63: PC = 00000104 instr = 2003000c RegW = 1 RegDst = 0 MemW = 0 ALUCtl = 010  regs of memfile kept ($2=7 $5=11 $7=7): 0
+info  step 64: PC = 00000108 instr = 2067fff7 RegW = 1 RegDst = 0 MemW = 0 ALUCtl = 010  regs of memfile kept ($2=7 $5=11 $7=7): 0
+info  step 65: PC = 0000010c instr = 00e22025 RegW = 1 RegDst = 1 MemW = 0 ALUCtl = 001  regs of memfile kept ($2=7 $5=11 $7=7): 0
+info  step 69: PC = 0000011c instr = 0064202a RegW = 1 RegDst = 1 MemW = 0 ALUCtl = 111  regs of memfile kept ($2=7 $5=11 $7=7): 0
+--- Table 23: fib.dat (SW12 = 1), run mode ---
+ERROR count when LEDG7 (halted) lights: HEX = 00000014, expected 00000076
+info  count a few ticks later = 00000019 (j end keeps executing), LEDG7 = 1
+ERROR mem word 10: HEX = 00000000, expected 00000037
+ERROR mem word 15: HEX = 00000000, expected 00000262
+ERROR $s0 = R[16]: HEX = 00000001, expected 000003db
+info  fib mem word  0 = 00000000

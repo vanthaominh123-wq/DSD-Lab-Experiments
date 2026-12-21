@@ -1,0 +1,18 @@
+ERROR cycle 0 pc=00000000: write register = 00000000, expected 00000002
+ERROR cycle 1 pc=00000004: write register = 00000000, expected 00000003
+ERROR cycle 2 pc=00000008: write register = 0000001f, expected 00000007
+ERROR cycle 2 pc=00000008: write value = xxxxxxxx, expected 00000003
+ERROR cycle 3 pc=0000000c: write register = 00000002, expected 00000004
+ERROR cycle 3 pc=0000000c: write value = xxxxxxxx, expected 00000007
+ERROR cycle 4 pc=00000010: write register = 00000004, expected 00000005
+ERROR cycle 4 pc=00000010: write value = xxxxxxxx, expected 00000004
+ERROR cycle 5 pc=00000014: write register = 00000004, expected 00000005
+ERROR cycle 5 pc=00000014: write value = xxxxxxxx, expected 0000000b
+ERROR cycle 7 pc=0000001c: pc = 000000XX, expected 0000001c
+ERROR cycle 7 pc=0000001c: instr = xxxxxxxx, expected 0064202a
+ERROR cycle 7 pc=0000001c: regwrite = 0000000X, expected 00000001
+ERROR cycle 7 pc=0000001c: write register = 000000Xx, expected 00000004
+ERROR cycle 7 pc=0000001c: write value = xxxxxxxx, expected 00000000
+ERROR cycle 7 pc=0000001c: memwrite = 0000000X, expected 00000000
+too many errors - stopped
+../../tb/tb_top.v:66: $finish called at 95000 (1ps)

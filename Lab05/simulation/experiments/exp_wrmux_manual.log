@@ -1,0 +1,44 @@
+cycle  pc        instr     | regwrite  reg  value     | memwrite  addr  data
+  0    00000000  20020005  |    1     $0   00000005  |    0        5   xxxxxxxx
+  1    00000004  2003000c  |    1     $0   0000000c  |    0       12   xxxxxxxx
+  2    00000008  2067fff7  |    1     $31  xxxxxxxx  |    0        x   xxxxxxxx
+  3    0000000c  00e22025  |    1     $2   xxxxxxxx  |    0        x   xxxxxxxx
+  4    00000010  00642824  |    1     $4   xxxxxxxx  |    0        x   xxxxxxxx
+  5    00000014  00a42820  |    1     $4   xxxxxxxx  |    0        x   xxxxxxxx
+  6    00000018  10a7000a  |    0     $0   xxxxxxxx  |    0        x   xxxxxxxx
+  7    000000XX  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+  8    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+  9    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 10    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 11    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 12    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 13    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 14    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 15    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 16    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 17    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 18    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 19    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 20    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 21    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 22    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 23    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 24    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 25    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 26    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 27    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 28    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 29    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 30    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 31    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 32    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 33    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 34    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 35    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 36    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 37    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 38    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 39    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+ 40    xxxxxxxx  xxxxxxxx  |    x     $x   xxxxxxxx  |    x        x   xxxxxxxx
+Timeout
+../../tb/tb_top_manual.v:27: $finish called at 425000 (1ps)

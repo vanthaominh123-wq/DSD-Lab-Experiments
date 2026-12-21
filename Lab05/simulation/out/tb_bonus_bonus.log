@@ -1,0 +1,13 @@
+VCD info: dumpfile bonus.vcd opened for output.
+bonus: 85 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $2 = 00000037
+  $8 = 00005600
+  $9 = 00005070
+  $10 = 00000001
+  $12 = fffffffb
+  $13 = 00000001
+  $14 = 00000002
+  $16 = 12345678
+  $31 = 00000034
+tb/tb_top.v:47: $finish called at 875000 (1ps)
