@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sun Dec 20 21:42:36 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ex17_cpu
+Top-level Entity Name : top_de2_115
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 5,476 / 114,480 ( 5 % )
+    Total combinational functions : 4,684 / 114,480 ( 4 % )
+    Dedicated logic registers : 3,580 / 114,480 ( 3 % )
+Total registers : 3580
+Total pins : 106 / 529 ( 20 % )
+Total virtual pins : 0
+Total memory bits : 90 / 3,981,312 ( < 1 % )
+Embedded Multiplier 9-bit elements : 0 / 532 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
