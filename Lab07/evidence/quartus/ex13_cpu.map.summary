@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sun Dec 20 21:13:21 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : ex13_cpu
+Top-level Entity Name : top_de2_115
+Family : Cyclone IV E
+Total logic elements : 6,350
+    Total combinational functions : 3,779
+    Dedicated logic registers : 2,972
+Total registers : 2972
+Total pins : 104
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
