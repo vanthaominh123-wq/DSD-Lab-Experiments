@@ -1,0 +1,14 @@
+VCD info: dumpfile tb_E10.vcd opened for output.
+Exercise E10 - student: Van Thao Minh, ID: EEEEIU22097
+  clock  q2 q1 q0
+    1    0  0  1
+    2    0  1  1
+    3    0  1  0
+    4    1  1  0
+    5    1  1  1
+    6    1  0  1
+    7    1  0  0
+    8    0  0  0
+    9    0  0  1
+   10    0  1  1
+tb/tb_E10.v:23: $finish called at 220000 (1ps)

@@ -1,0 +1,2 @@
+sim/G1_silent_bugs.v:76: error: Wrong number of ports. Expecting 9, got 8.
+1 error(s) during elaboration.

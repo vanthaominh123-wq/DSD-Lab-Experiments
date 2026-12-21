@@ -1,0 +1,8 @@
+VCD info: dumpfile tb_A3.vcd opened for output.
+Exercise A3 - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  |  y_not  y_or  y_and  y_nand  y_xnor
+ 10 ns  0  0  |  1  0  0  1  1
+ 20 ns  0  1  |  1  1  0  1  0
+ 30 ns  1  0  |  0  1  0  1  0
+ 40 ns  1  1  |  0  1  1  0  1
+tb/tb_A3.v:27: $finish called at 40000 (1ps)

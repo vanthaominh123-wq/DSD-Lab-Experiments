@@ -1,0 +1,883 @@
+$date
+	Sun Dec 20 16:22:26 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_E8 $end
+$var wire 4 ! q_ring [3:0] $end
+$var wire 4 " q_john [3:0] $end
+$var reg 1 # clk $end
+$var reg 4 $ rj [3:0] $end
+$var reg 4 % rr [3:0] $end
+$var reg 1 & rstn $end
+$var integer 32 ' errors [31:0] $end
+$var integer 32 ( i [31:0] $end
+$scope module dut $end
+$var wire 1 # clk $end
+$var wire 1 & rstn $end
+$var wire 4 ) q_ring [3:0] $end
+$var wire 4 * q_john [3:0] $end
+$scope module u1 $end
+$var wire 1 # clk $end
+$var wire 1 & rstn $end
+$var wire 4 + qn [3:0] $end
+$var wire 4 , q [3:0] $end
+$scope module f1 $end
+$var wire 1 # clk $end
+$var wire 1 - clrn $end
+$var wire 1 . d $end
+$var wire 1 / n1 $end
+$var wire 1 0 n2 $end
+$var wire 1 1 n3 $end
+$var wire 1 2 n4 $end
+$var wire 1 & prn $end
+$var wire 1 3 q $end
+$var wire 1 4 qn $end
+$upscope $end
+$scope module f2 $end
+$var wire 1 # clk $end
+$var wire 1 & clrn $end
+$var wire 1 5 d $end
+$var wire 1 6 n1 $end
+$var wire 1 7 n2 $end
+$var wire 1 8 n3 $end
+$var wire 1 9 n4 $end
+$var wire 1 : prn $end
+$var wire 1 ; q $end
+$var wire 1 < qn $end
+$upscope $end
+$scope module f3 $end
+$var wire 1 # clk $end
+$var wire 1 & clrn $end
+$var wire 1 = d $end
+$var wire 1 > n1 $end
+$var wire 1 ? n2 $end
+$var wire 1 @ n3 $end
+$var wire 1 A n4 $end
+$var wire 1 B prn $end
+$var wire 1 C q $end
+$var wire 1 D qn $end
+$upscope $end
+$scope module f4 $end
+$var wire 1 # clk $end
+$var wire 1 & clrn $end
+$var wire 1 E d $end
+$var wire 1 F n1 $end
+$var wire 1 G n2 $end
+$var wire 1 H n3 $end
+$var wire 1 I n4 $end
+$var wire 1 J prn $end
+$var wire 1 K q $end
+$var wire 1 L qn $end
+$upscope $end
+$upscope $end
+$scope module u2 $end
+$var wire 1 # clk $end
+$var wire 1 & rstn $end
+$var wire 4 M qn [3:0] $end
+$var wire 4 N q [3:0] $end
+$scope module f1 $end
+$var wire 1 # clk $end
+$var wire 1 & clrn $end
+$var wire 1 O d $end
+$var wire 1 P n1 $end
+$var wire 1 Q n2 $end
+$var wire 1 R n3 $end
+$var wire 1 S n4 $end
+$var wire 1 T prn $end
+$var wire 1 U q $end
+$var wire 1 V qn $end
+$upscope $end
+$scope module f2 $end
+$var wire 1 # clk $end
+$var wire 1 & clrn $end
+$var wire 1 W d $end
+$var wire 1 X n1 $end
+$var wire 1 Y n2 $end
+$var wire 1 Z n3 $end
+$var wire 1 [ n4 $end
+$var wire 1 \ prn $end
+$var wire 1 ] q $end
+$var wire 1 ^ qn $end
+$upscope $end
+$scope module f3 $end
+$var wire 1 # clk $end
+$var wire 1 & clrn $end
+$var wire 1 _ d $end
+$var wire 1 ` n1 $end
+$var wire 1 a n2 $end
+$var wire 1 b n3 $end
+$var wire 1 c n4 $end
+$var wire 1 d prn $end
+$var wire 1 e q $end
+$var wire 1 f qn $end
+$upscope $end
+$scope module f4 $end
+$var wire 1 # clk $end
+$var wire 1 & clrn $end
+$var wire 1 g d $end
+$var wire 1 h n1 $end
+$var wire 1 i n2 $end
+$var wire 1 j n3 $end
+$var wire 1 k n4 $end
+$var wire 1 l prn $end
+$var wire 1 m q $end
+$var wire 1 n qn $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+xn
+xm
+1l
+xk
+xj
+xi
+xh
+xg
+xf
+xe
+1d
+xc
+xb
+xa
+x`
+x_
+x^
+x]
+1\
+x[
+xZ
+xY
+xX
+xW
+xV
+xU
+1T
+xS
+xR
+xQ
+xP
+xO
+bx N
+bx M
+xL
+xK
+1J
+xI
+xH
+xG
+xF
+xE
+xD
+xC
+1B
+xA
+x@
+x?
+x>
+x=
+x<
+x;
+1:
+x9
+x8
+x7
+x6
+x5
+x4
+x3
+x2
+x1
+x0
+x/
+x.
+1-
+bx ,
+bx +
+bx *
+bx )
+bx (
+b0 '
+0&
+b1000 %
+b0 $
+0#
+bx "
+bx !
+$end
+#1000
+1O
+15
+1n
+1k
+1j
+1i
+1f
+1c
+1b
+1a
+1^
+1[
+1Z
+1Y
+b1111 M
+1V
+1S
+1R
+1Q
+1L
+1I
+1H
+1G
+1D
+1A
+1@
+1?
+bx111 +
+1<
+19
+18
+17
+b1xxx !
+b1xxx )
+b1xxx ,
+13
+11
+10
+1/
+#2000
+0g
+0_
+0W
+0.
+0E
+0=
+0m
+0h
+0e
+0`
+0]
+0X
+b0 "
+b0 *
+b0 N
+0U
+0P
+0K
+0F
+0C
+0>
+b1000 !
+b1000 )
+b1000 ,
+0;
+06
+b111 +
+04
+#3000
+12
+#10000
+1#
+#11000
+00
+01
+08
+0@
+0H
+0R
+0Z
+0b
+0j
+#12000
+11
+b1111 +
+14
+#13000
+b111 +
+04
+#15000
+1&
+#20000
+b1 (
+0#
+#21000
+10
+18
+1@
+1H
+1R
+1Z
+1b
+1j
+#22000
+0/
+09
+0S
+#23000
+16
+1P
+#30000
+b1000 $
+b100 %
+1#
+#31000
+01
+07
+0@
+0H
+0Q
+0Z
+0b
+0j
+#32000
+1=
+1W
+b1111 +
+14
+b1100 !
+b1100 )
+b1100 ,
+1;
+b1000 "
+b1000 *
+b1000 N
+1U
+#33000
+05
+b100 !
+b100 )
+b100 ,
+03
+b1011 +
+0<
+b111 M
+0V
+#34000
+19
+#40000
+b10 (
+0#
+#41000
+11
+17
+1@
+1H
+1Q
+1Z
+1b
+1j
+#42000
+06
+0A
+0[
+#43000
+1>
+1X
+#50000
+b1100 $
+b10 %
+1#
+#51000
+01
+08
+0?
+0H
+0Q
+0Y
+0b
+0j
+#52000
+1E
+1_
+b1111 +
+1<
+b110 !
+b110 )
+b110 ,
+1C
+b1100 "
+b1100 *
+b1100 N
+1]
+#53000
+0=
+b10 !
+b10 )
+b10 ,
+0;
+b1101 +
+0D
+b11 M
+0^
+#54000
+1A
+#60000
+b11 (
+0#
+#61000
+11
+18
+1?
+1H
+1Q
+1Y
+1b
+1j
+#62000
+0>
+0I
+0c
+#63000
+1F
+1`
+#70000
+b1110 $
+b1 %
+1#
+#71000
+01
+08
+0@
+0G
+0Q
+0Y
+0a
+0j
+#72000
+1.
+1g
+b1111 +
+1D
+b11 !
+b11 )
+b11 ,
+1K
+b1110 "
+b1110 *
+b1110 N
+1e
+#73000
+0E
+b1 !
+b1 )
+b1 ,
+0C
+b1110 +
+0L
+b1 M
+0f
+#74000
+1I
+#80000
+b100 (
+0#
+#81000
+11
+18
+1@
+1G
+1Q
+1Y
+1a
+1j
+#82000
+02
+0F
+0k
+#83000
+1/
+1h
+#90000
+b1111 $
+b1000 %
+1#
+#91000
+00
+08
+0@
+0H
+0Q
+0Y
+0a
+0i
+#92000
+15
+b1001 !
+b1001 )
+b1001 ,
+13
+b1111 +
+1L
+b1111 "
+b1111 *
+b1111 N
+1m
+#93000
+0.
+0O
+b111 +
+04
+b1000 !
+b1000 )
+b1000 ,
+0K
+b0 M
+0n
+#94000
+12
+1S
+#100000
+b101 (
+0#
+#101000
+10
+18
+1@
+1H
+1Q
+1Y
+1a
+1i
+#102000
+0/
+09
+0P
+#103000
+16
+#110000
+b111 $
+b100 %
+1#
+#111000
+01
+07
+0@
+0H
+0R
+0Y
+0a
+0i
+#112000
+1=
+b1111 +
+14
+b1100 !
+b1100 )
+b1100 ,
+1;
+b1000 M
+1V
+#113000
+05
+0W
+b100 !
+b100 )
+b100 ,
+03
+b1011 +
+0<
+b111 "
+b111 *
+b111 N
+0U
+#114000
+19
+1[
+#120000
+b110 (
+0#
+#121000
+11
+17
+1@
+1H
+1R
+1Y
+1a
+1i
+#122000
+06
+0A
+0X
+#123000
+1>
+#130000
+b11 $
+b10 %
+1#
+#131000
+01
+08
+0?
+0H
+0R
+0Z
+0a
+0i
+#132000
+1E
+b1111 +
+1<
+b110 !
+b110 )
+b110 ,
+1C
+b1100 M
+1^
+#133000
+0=
+0_
+b10 !
+b10 )
+b10 ,
+0;
+b1101 +
+0D
+b11 "
+b11 *
+b11 N
+0]
+#134000
+1A
+1c
+#140000
+b111 (
+0#
+#141000
+11
+18
+1?
+1H
+1R
+1Z
+1a
+1i
+#142000
+0>
+0I
+0`
+#143000
+1F
+#150000
+b1 $
+b1 %
+1#
+#151000
+01
+08
+0@
+0G
+0R
+0Z
+0b
+0i
+#152000
+1.
+b1111 +
+1D
+b11 !
+b11 )
+b11 ,
+1K
+b1110 M
+1f
+#153000
+0E
+0g
+b1 !
+b1 )
+b1 ,
+0C
+b1110 +
+0L
+b1 "
+b1 *
+b1 N
+0e
+#154000
+1I
+1k
+#160000
+b1000 (
+0#
+#161000
+11
+18
+1@
+1G
+1R
+1Z
+1b
+1i
+#162000
+02
+0F
+0h
+#163000
+1/
+#170000
+b0 $
+b1000 %
+1#
+#171000
+00
+08
+0@
+0H
+0R
+0Z
+0b
+0j
+#172000
+15
+1O
+b1001 !
+b1001 )
+b1001 ,
+13
+b1111 +
+1L
+b1111 M
+1n
+#173000
+0.
+b111 +
+04
+b1000 !
+b1000 )
+b1000 ,
+0K
+b0 "
+b0 *
+b0 N
+0m
+#174000
+12
+#180000
+b1001 (
+0#
+#181000
+10
+18
+1@
+1H
+1R
+1Z
+1b
+1j
+#182000
+0/
+09
+0S
+#183000
+16
+1P
+#190000
+b1000 $
+b100 %
+1#
+#191000
+01
+07
+0@
+0H
+0Q
+0Z
+0b
+0j
+#192000
+1=
+1W
+b1111 +
+14
+b1100 !
+b1100 )
+b1100 ,
+1;
+b1000 "
+b1000 *
+b1000 N
+1U
+#193000
+05
+b100 !
+b100 )
+b100 ,
+03
+b1011 +
+0<
+b111 M
+0V
+#194000
+19
+#200000
+b1010 (
+0#
+#201000
+11
+17
+1@
+1H
+1Q
+1Z
+1b
+1j
+#202000
+06
+0A
+0[
+#203000
+1>
+1X
+#210000
+b1100 $
+b10 %
+1#
+#211000
+01
+08
+0?
+0H
+0Q
+0Y
+0b
+0j
+#212000
+1E
+1_
+b1111 +
+1<
+b110 !
+b110 )
+b110 ,
+1C
+b1100 "
+b1100 *
+b1100 N
+1]
+#213000
+0=
+b10 !
+b10 )
+b10 ,
+0;
+b1101 +
+0D
+b11 M
+0^
+#214000
+1A
+#220000
+b1011 (
+0#

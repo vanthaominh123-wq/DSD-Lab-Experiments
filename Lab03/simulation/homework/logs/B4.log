@@ -1,0 +1,12 @@
+VCD info: dumpfile tb_B4.vcd opened for output.
+Exercise B4 - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  bin  |  hd  hb  fd  fb
+ 10 ns  0  0  0  |  0  0  0  0
+ 20 ns  0  0  1  |  0  0  1  1
+ 30 ns  0  1  0  |  1  1  1  1
+ 40 ns  0  1  1  |  1  1  0  1
+ 50 ns  1  0  0  |  1  0  1  0
+ 60 ns  1  0  1  |  1  0  0  0
+ 70 ns  1  1  0  |  0  0  0  0
+ 80 ns  1  1  1  |  0  0  1  1
+tb/tb_B4.v:26: $finish called at 80000 (1ps)

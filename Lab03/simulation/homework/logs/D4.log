@@ -1,0 +1,52 @@
+VCD info: dumpfile tb_D4.vcd opened for output.
+Exercise D4 - student: Van Thao Minh, ID: EEEEIU22097
+  0 ns  clk=0 clrn=0 prn=1 d=0 | q=x qn=x
+  1 ns  clk=0 clrn=0 prn=1 d=0 | q=x qn=1
+  2 ns  clk=0 clrn=0 prn=1 d=0 | q=0 qn=1
+ 10 ns  clk=1 clrn=0 prn=1 d=0 | q=0 qn=1
+ 15 ns  clk=1 clrn=1 prn=1 d=0 | q=0 qn=1
+ 20 ns  clk=0 clrn=1 prn=1 d=0 | q=0 qn=1
+ 25 ns  clk=0 clrn=1 prn=1 d=1 | q=0 qn=1
+ 30 ns  clk=1 clrn=1 prn=1 d=1 | q=0 qn=1
+ 32 ns  clk=1 clrn=1 prn=1 d=1 | q=1 qn=1
+ 33 ns  clk=1 clrn=1 prn=1 d=1 | q=1 qn=0
+ 40 ns  clk=0 clrn=1 prn=1 d=1 | q=1 qn=0
+ 45 ns  clk=0 clrn=1 prn=1 d=0 | q=1 qn=0
+ 50 ns  clk=1 clrn=1 prn=1 d=0 | q=1 qn=0
+ 52 ns  clk=1 clrn=1 prn=1 d=0 | q=1 qn=1
+ 53 ns  clk=1 clrn=1 prn=1 d=0 | q=0 qn=1
+ 60 ns  clk=0 clrn=1 prn=1 d=0 | q=0 qn=1
+ 65 ns  clk=0 clrn=1 prn=1 d=1 | q=0 qn=1
+ 70 ns  clk=1 clrn=1 prn=1 d=1 | q=0 qn=1
+ 72 ns  clk=1 clrn=1 prn=1 d=1 | q=1 qn=1
+ 73 ns  clk=1 clrn=1 prn=1 d=1 | q=1 qn=0
+ 75 ns  clk=1 clrn=0 prn=1 d=1 | q=1 qn=0
+ 76 ns  clk=1 clrn=0 prn=1 d=1 | q=1 qn=1
+ 77 ns  clk=1 clrn=0 prn=1 d=1 | q=0 qn=1
+ 80 ns  clk=0 clrn=0 prn=1 d=1 | q=0 qn=1
+ 83 ns  clk=0 clrn=1 prn=1 d=1 | q=0 qn=1
+ 90 ns  clk=1 clrn=1 prn=1 d=1 | q=0 qn=1
+ 92 ns  clk=1 clrn=1 prn=1 d=1 | q=1 qn=1
+ 93 ns  clk=1 clrn=1 prn=1 d=1 | q=1 qn=0
+100 ns  clk=0 clrn=1 prn=1 d=1 | q=1 qn=0
+101 ns  clk=0 clrn=1 prn=0 d=1 | q=1 qn=0
+104 ns  clk=0 clrn=1 prn=1 d=0 | q=1 qn=0
+110 ns  clk=1 clrn=1 prn=1 d=0 | q=1 qn=0
+112 ns  clk=1 clrn=1 prn=1 d=0 | q=1 qn=1
+113 ns  clk=1 clrn=1 prn=1 d=0 | q=0 qn=1
+120 ns  clk=0 clrn=1 prn=1 d=0 | q=0 qn=1
+130 ns  clk=1 clrn=1 prn=1 d=0 | q=0 qn=1
+134 ns  clk=1 clrn=1 prn=1 d=1 | q=0 qn=1
+140 ns  clk=0 clrn=1 prn=1 d=1 | q=0 qn=1
+150 ns  clk=1 clrn=1 prn=1 d=1 | q=0 qn=1
+152 ns  clk=1 clrn=1 prn=1 d=1 | q=1 qn=1
+153 ns  clk=1 clrn=1 prn=1 d=1 | q=1 qn=0
+160 ns  clk=0 clrn=1 prn=1 d=1 | q=1 qn=0
+170 ns  clk=1 clrn=1 prn=1 d=1 | q=1 qn=0
+174 ns  clk=1 clrn=1 prn=1 d=0 | q=1 qn=0
+180 ns  clk=0 clrn=1 prn=1 d=0 | q=1 qn=0
+190 ns  clk=1 clrn=1 prn=1 d=0 | q=1 qn=0
+192 ns  clk=1 clrn=1 prn=1 d=0 | q=1 qn=1
+193 ns  clk=1 clrn=1 prn=1 d=0 | q=0 qn=1
+200 ns  clk=0 clrn=1 prn=1 d=0 | q=0 qn=1
+tb/tb_D4.v:30: $finish called at 204000 (1ps)

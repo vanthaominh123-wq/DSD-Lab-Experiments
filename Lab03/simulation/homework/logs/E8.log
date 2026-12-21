@@ -1,0 +1,14 @@
+VCD info: dumpfile tb_E8.vcd opened for output.
+Exercise E8 - student: Van Thao Minh, ID: EEEEIU22097
+  clock  ring y1..y4  Johnson y1..y4
+    1    0100         1000
+    2    0010         1100
+    3    0001         1110
+    4    1000         1111
+    5    0100         0111
+    6    0010         0011
+    7    0001         0001
+    8    1000         0000
+    9    0100         1000
+   10    0010         1100
+tb/tb_E8.v:23: $finish called at 220000 (1ps)

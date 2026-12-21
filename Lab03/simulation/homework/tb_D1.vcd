@@ -1,0 +1,121 @@
+$date
+	Sun Dec 20 16:22:22 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_D1 $end
+$var wire 1 ! qn2 $end
+$var wire 1 " qn1 $end
+$var wire 1 # q2 $end
+$var wire 1 $ q1 $end
+$var reg 1 % r $end
+$var reg 1 & rn $end
+$var reg 1 ' s $end
+$var reg 1 ( sn $end
+$var integer 32 ) errors [31:0] $end
+$scope module u1 $end
+$var wire 1 $ q $end
+$var wire 1 " qn $end
+$var wire 1 % r $end
+$var wire 1 ' s $end
+$upscope $end
+$scope module u2 $end
+$var wire 1 # q $end
+$var wire 1 ! qn $end
+$var wire 1 & rn $end
+$var wire 1 ( sn $end
+$upscope $end
+$scope task step $end
+$var reg 1 * vr $end
+$var reg 1 + vs $end
+$var reg 80 , what [79:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b111000001101111011101110110010101110010001011010111010101110000 ,
+0+
+0*
+b0 )
+1(
+0'
+1&
+0%
+x$
+x#
+x"
+x!
+$end
+#10000
+0(
+1'
+b11100110110010101110100 ,
+1+
+#11000
+1#
+0"
+#12000
+0!
+1$
+#20000
+1(
+0'
+b1101000011011110110110001100100 ,
+0+
+#30000
+0&
+1%
+b111001001100101011100110110010101110100 ,
+1*
+#31000
+1!
+0$
+#32000
+0#
+1"
+#40000
+1&
+0%
+b1101000011011110110110001100100 ,
+0*
+#50000
+0(
+1'
+b11100110110010101110100 ,
+1+
+#51000
+1#
+0"
+#52000
+0!
+1$
+#60000
+0&
+1%
+b11001100110111101110010011000100110100101100100011001000110010101101110 ,
+1*
+#61000
+1!
+0$
+#70000
+1(
+0'
+b111001001100101011100110110010101110100 ,
+0+
+#71000
+0#
+1"
+#80000
+1&
+0%
+b1101000011011110110110001100100 ,
+0*
+#90000

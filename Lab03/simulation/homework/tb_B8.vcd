@@ -1,0 +1,249 @@
+$date
+	Sun Dec 20 16:22:16 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_B8 $end
+$var wire 1 ! lt $end
+$var wire 1 " gt $end
+$var wire 1 # eq $end
+$var reg 4 $ a [3:0] $end
+$var reg 4 % b [3:0] $end
+$var integer 32 & errors [31:0] $end
+$scope module dut $end
+$var wire 4 ' a [3:0] $end
+$var wire 4 ( b [3:0] $end
+$var wire 1 # eq $end
+$var wire 1 ) g0 $end
+$var wire 1 * g1 $end
+$var wire 1 + g2 $end
+$var wire 1 , g3 $end
+$var wire 1 " gt $end
+$var wire 1 - l0 $end
+$var wire 1 . l1 $end
+$var wire 1 / l2 $end
+$var wire 1 0 l3 $end
+$var wire 1 ! lt $end
+$var wire 4 1 e [3:0] $end
+$var wire 4 2 bn [3:0] $end
+$var wire 4 3 an [3:0] $end
+$upscope $end
+$scope task show $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1111 3
+b1111 2
+b1111 1
+00
+0/
+0.
+0-
+0,
+0+
+0*
+0)
+b0 (
+b0 '
+b0 &
+b0 %
+b0 $
+1#
+0"
+0!
+$end
+#10000
+0#
+1!
+0-
+0"
+0)
+b1010 2
+1/
+b1001 1
+b1100 3
+0*
+b101 %
+b101 (
+b11 $
+b11 '
+#20000
+1"
+1+
+0!
+b1100 2
+0/
+b1010 3
+b11 %
+b11 (
+b101 $
+b101 '
+#30000
+0"
+1#
+0!
+b110 2
+00
+b1111 1
+b110 3
+0,
+0+
+b1001 %
+b1001 (
+b1001 $
+b1001 '
+#40000
+1"
+1,
+0#
+0!
+b1000 2
+0/
+0.
+b0 1
+b111 3
+b111 %
+b111 (
+b1000 $
+b1000 '
+#50000
+1!
+10
+0"
+b111 2
+b1000 3
+0,
+b1000 %
+b1000 (
+b111 $
+b111 '
+#60000
+1"
+1)
+0!
+00
+b1 2
+b1110 1
+b0 3
+b1110 %
+b1110 (
+b1111 $
+b1111 '
+#70000
+1!
+1-
+0"
+0)
+b0 2
+b1 3
+b1111 %
+b1111 (
+b1110 $
+b1110 '
+#80000
+1"
+1)
+0!
+0-
+b1111 2
+b1110 3
+b0 %
+b0 (
+b1 $
+b1 '
+#90000
+1!
+1-
+0"
+0)
+b1110 2
+b1111 3
+b1 %
+b1 (
+b0 $
+b0 '
+#100000
+0!
+1#
+0-
+0"
+b1111 1
+b11 2
+00
+0/
+b11 3
+0,
+0+
+b1100 %
+b1100 (
+b1100 $
+b1100 '
+#110000
+1,
+0#
+0!
+1"
+b1001 2
+0.
+b11 1
+b101 3
+0*
+b110 %
+b110 (
+b1010 $
+b1010 '
+#120000
+1!
+10
+0"
+b101 2
+b1001 3
+0,
+b1010 %
+b1010 (
+b110 $
+b110 '
+#130000
+0!
+1#
+00
+b0 2
+b1111 1
+b0 3
+b1111 %
+b1111 (
+b1111 $
+b1111 '
+#140000
+1!
+0#
+10
+b11 2
+b111 1
+b1011 3
+b1100 %
+b1100 (
+b100 $
+b100 '
+#150000
+1"
+1,
+0!
+b1101 2
+00
+b0 1
+b10 3
+b10 %
+b10 (
+b1101 $
+b1101 '
+#160000

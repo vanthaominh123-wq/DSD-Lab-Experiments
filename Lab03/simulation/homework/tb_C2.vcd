@@ -1,0 +1,350 @@
+$date
+	Sun Dec 20 16:22:18 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_C2 $end
+$var wire 1 ! y_tree $end
+$var wire 1 " y_gate $end
+$var reg 4 # d [3:0] $end
+$var reg 2 $ s [1:0] $end
+$var integer 32 % errors [31:0] $end
+$scope module dut $end
+$var wire 4 & d [3:0] $end
+$var wire 2 ' s [1:0] $end
+$var wire 1 ! y_tree $end
+$var wire 1 " y_gate $end
+$scope module u1 $end
+$var wire 4 ( d [3:0] $end
+$var wire 2 ) s [1:0] $end
+$var wire 1 * s0n $end
+$var wire 1 + s1n $end
+$var wire 1 , t0 $end
+$var wire 1 - t1 $end
+$var wire 1 . t2 $end
+$var wire 1 / t3 $end
+$var wire 1 " y $end
+$upscope $end
+$scope module u2 $end
+$var wire 4 0 d [3:0] $end
+$var wire 2 1 s [1:0] $end
+$var wire 1 2 ylo $end
+$var wire 1 3 yhi $end
+$var wire 1 ! y $end
+$scope module m0 $end
+$var wire 1 4 i0 $end
+$var wire 1 5 i1 $end
+$var wire 1 6 s $end
+$var wire 1 7 sn $end
+$var wire 1 8 t0 $end
+$var wire 1 9 t1 $end
+$var wire 1 2 y $end
+$upscope $end
+$scope module m1 $end
+$var wire 1 : i0 $end
+$var wire 1 ; i1 $end
+$var wire 1 < s $end
+$var wire 1 = sn $end
+$var wire 1 > t0 $end
+$var wire 1 ? t1 $end
+$var wire 1 3 y $end
+$upscope $end
+$scope module m2 $end
+$var wire 1 2 i0 $end
+$var wire 1 3 i1 $end
+$var wire 1 @ s $end
+$var wire 1 A sn $end
+$var wire 1 B t0 $end
+$var wire 1 C t1 $end
+$var wire 1 ! y $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope task show $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0C
+0B
+1A
+0@
+0?
+0>
+1=
+0<
+0;
+0:
+09
+08
+17
+06
+05
+04
+03
+02
+b0 1
+b0 0
+0/
+0.
+0-
+0,
+1+
+1*
+b0 )
+b0 (
+b0 '
+b0 &
+b0 %
+b0 $
+b0 #
+0"
+0!
+$end
+#10000
+1!
+1B
+1"
+12
+13
+1,
+18
+1>
+14
+15
+1:
+1;
+b1111 #
+b1111 &
+b1111 (
+b1111 0
+#20000
+03
+0>
+05
+0:
+0;
+b1 #
+b1 &
+b1 (
+b1 0
+#30000
+0!
+0B
+0"
+02
+13
+0,
+08
+1>
+04
+15
+1:
+1;
+b1110 #
+b1110 &
+b1110 (
+b1110 0
+#40000
+03
+0>
+0*
+07
+0=
+05
+0:
+0;
+16
+1<
+b0 #
+b0 &
+b0 (
+b0 0
+b1 $
+b1 '
+b1 )
+b1 1
+#50000
+1!
+1B
+1"
+12
+13
+1-
+19
+1?
+14
+15
+1:
+1;
+b1111 #
+b1111 &
+b1111 (
+b1111 0
+#60000
+03
+0?
+04
+0:
+0;
+b10 #
+b10 &
+b10 (
+b10 0
+#70000
+0!
+0B
+0"
+02
+13
+0-
+09
+1?
+14
+05
+1:
+1;
+b1101 #
+b1101 &
+b1101 (
+b1101 0
+#80000
+03
+0!
+1*
+0+
+17
+1=
+0?
+0A
+0C
+04
+0:
+0;
+06
+0<
+1@
+b0 #
+b0 &
+b0 (
+b0 0
+b10 $
+b10 '
+b10 )
+b10 1
+#90000
+1!
+1C
+1"
+12
+13
+1.
+18
+1>
+14
+15
+1:
+1;
+b1111 #
+b1111 &
+b1111 (
+b1111 0
+#100000
+02
+08
+04
+05
+0;
+b100 #
+b100 &
+b100 (
+b100 0
+#110000
+0!
+0C
+0"
+12
+03
+0.
+18
+0>
+14
+15
+0:
+1;
+b1011 #
+b1011 &
+b1011 (
+b1011 0
+#120000
+02
+08
+0*
+07
+0=
+04
+05
+0;
+16
+1<
+b0 #
+b0 &
+b0 (
+b0 0
+b11 $
+b11 '
+b11 )
+b11 1
+#130000
+1!
+1C
+1"
+12
+13
+1/
+19
+1?
+14
+15
+1:
+1;
+b1111 #
+b1111 &
+b1111 (
+b1111 0
+#140000
+02
+09
+04
+05
+0:
+b1000 #
+b1000 &
+b1000 (
+b1000 0
+#150000
+0!
+0C
+0"
+12
+03
+0/
+19
+0?
+14
+15
+1:
+0;
+b111 #
+b111 &
+b111 (
+b111 0
+#160000

@@ -1,0 +1,14 @@
+VCD info: dumpfile tb_E2.vcd opened for output.
+Exercise E2 - student: Van Thao Minh, ID: EEEEIU22097
+  time  sin | q    sout
+ 40 ns   1  | 0001  0
+ 60 ns   1  | 0011  0
+ 80 ns   0  | 0110  0
+100 ns   1  | 1101  1
+120 ns   0  | 1010  1
+140 ns   0  | 0100  0
+160 ns   1  | 1001  1
+180 ns   1  | 0011  0
+200 ns   1  | 0111  0
+220 ns   0  | 1110  1
+tb/tb_E2.v:24: $finish called at 220000 (1ps)

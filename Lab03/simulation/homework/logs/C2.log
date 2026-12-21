@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_C2.vcd opened for output.
+Exercise C2 - student: Van Thao Minh, ID: EEEEIU22097
+  time  s  d  |  y_gate  y_tree
+ 10 ns  00  0000  |  0  0
+ 20 ns  00  1111  |  1  1
+ 30 ns  00  0001  |  1  1
+ 40 ns  00  1110  |  0  0
+ 50 ns  01  0000  |  0  0
+ 60 ns  01  1111  |  1  1
+ 70 ns  01  0010  |  1  1
+ 80 ns  01  1101  |  0  0
+ 90 ns  10  0000  |  0  0
+100 ns  10  1111  |  1  1
+110 ns  10  0100  |  1  1
+120 ns  10  1011  |  0  0
+130 ns  11  0000  |  0  0
+140 ns  11  1111  |  1  1
+150 ns  11  1000  |  1  1
+160 ns  11  0111  |  0  0
+tb/tb_C2.v:38: $finish called at 160000 (1ps)

@@ -1,0 +1,12 @@
+VCD info: dumpfile tb_C5.vcd opened for output.
+Exercise C5 - student: Van Thao Minh, ID: EEEEIU22097
+  time  d  s  |  y
+ 10 ns  0  00  |  0000
+ 20 ns  0  01  |  0000
+ 30 ns  0  10  |  0000
+ 40 ns  0  11  |  0000
+ 50 ns  1  00  |  0001
+ 60 ns  1  01  |  0010
+ 70 ns  1  10  |  0100
+ 80 ns  1  11  |  1000
+tb/tb_C5.v:24: $finish called at 80000 (1ps)

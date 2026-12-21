@@ -1,0 +1,5 @@
+ROM variants (quartus_map, revision lab3_ex4):
+case + clocked (project):        Total logic elements : 257 | memory bits 0
+case + combinational (async):    Total logic elements : 250 | memory bits 0
+$readmemb, default:              257 LEs | memory bits 0
+$readmemb + romstyle=M9K:        Total logic elements : 239 | Total memory bits : 224

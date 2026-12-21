@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_B6.vcd opened for output.
+Exercise B6 - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  m  |  s  cout  v
+ 10 ns  5  3  0  |  8  0  1
+ 20 ns  5  3  1  |  2  1  0
+ 30 ns  3  5  1  |  14  0  0
+ 40 ns  7  1  0  |  8  0  1
+ 50 ns  7  1  1  |  6  1  0
+ 60 ns  8  1  1  |  7  1  1
+ 70 ns  4  4  1  |  0  1  0
+ 80 ns  0  1  1  |  15  0  0
+ 90 ns  6  7  0  |  13  0  1
+100 ns  15  1  0  |  0  1  0
+110 ns  2  2  0  |  4  0  0
+120 ns  9  6  1  |  3  1  1
+130 ns  12  4  1  |  8  1  0
+140 ns  8  8  0  |  0  1  1
+150 ns  7  9  1  |  14  0  1
+160 ns  1  15  0  |  0  1  0
+tb/tb_B6.v:40: $finish called at 160000 (1ps)

@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_B8.vcd opened for output.
+Exercise B8 - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  |  lt  eq  gt
+ 10 ns  0  0  |  0  1  0
+ 20 ns  3  5  |  1  0  0
+ 30 ns  5  3  |  0  0  1
+ 40 ns  9  9  |  0  1  0
+ 50 ns  8  7  |  0  0  1
+ 60 ns  7  8  |  1  0  0
+ 70 ns  15  14  |  0  0  1
+ 80 ns  14  15  |  1  0  0
+ 90 ns  1  0  |  0  0  1
+100 ns  0  1  |  1  0  0
+110 ns  12  12  |  0  1  0
+120 ns  10  6  |  0  0  1
+130 ns  6  10  |  1  0  0
+140 ns  15  15  |  0  1  0
+150 ns  4  12  |  1  0  0
+160 ns  13  2  |  0  0  1
+tb/tb_B8.v:39: $finish called at 160000 (1ps)

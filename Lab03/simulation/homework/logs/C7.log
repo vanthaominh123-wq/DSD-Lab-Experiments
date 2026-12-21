@@ -1,0 +1,12 @@
+VCD info: dumpfile tb_C7.vcd opened for output.
+Exercise C7 - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  cin  |  s  cout
+ 10 ns  0  0  0  |  0  0
+ 20 ns  0  0  1  |  1  0
+ 30 ns  0  1  0  |  1  0
+ 40 ns  0  1  1  |  0  1
+ 50 ns  1  0  0  |  1  0
+ 60 ns  1  0  1  |  0  1
+ 70 ns  1  1  0  |  0  1
+ 80 ns  1  1  1  |  1  1
+tb/tb_C7.v:24: $finish called at 80000 (1ps)

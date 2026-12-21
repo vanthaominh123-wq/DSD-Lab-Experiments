@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_B11.vcd opened for output.
+Exercise B11 - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  cin  |  cout  s
+ 10 ns  0  0  0  |  0  0
+ 20 ns  2  3  0  |  0  5
+ 30 ns  4  5  0  |  0  9
+ 40 ns  5  5  0  |  1  0
+ 50 ns  9  1  0  |  1  0
+ 60 ns  7  6  0  |  1  3
+ 70 ns  8  8  0  |  1  6
+ 80 ns  9  9  0  |  1  8
+ 90 ns  9  9  1  |  1  9
+100 ns  6  3  1  |  1  0
+110 ns  4  4  1  |  0  9
+120 ns  3  7  0  |  1  0
+130 ns  5  8  0  |  1  3
+140 ns  9  0  1  |  1  0
+150 ns  1  8  0  |  0  9
+160 ns  8  7  1  |  1  6
+tb/tb_B11.v:39: $finish called at 160000 (1ps)

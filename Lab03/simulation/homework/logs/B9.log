@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_B9.vcd opened for output.
+Exercise B9 - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  |  p
+ 10 ns  0  0  |  0
+ 20 ns  0  1  |  0
+ 30 ns  0  2  |  0
+ 40 ns  0  3  |  0
+ 50 ns  1  0  |  0
+ 60 ns  1  1  |  1
+ 70 ns  1  2  |  2
+ 80 ns  1  3  |  3
+ 90 ns  2  0  |  0
+100 ns  2  1  |  2
+110 ns  2  2  |  4
+120 ns  2  3  |  6
+130 ns  3  0  |  0
+140 ns  3  1  |  3
+150 ns  3  2  |  6
+160 ns  3  3  |  9
+tb/tb_B9.v:24: $finish called at 160000 (1ps)

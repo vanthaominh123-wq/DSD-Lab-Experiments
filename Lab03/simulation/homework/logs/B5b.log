@@ -1,0 +1,16 @@
+VCD info: dumpfile tb_B5b.vcd opened for output.
+Exercise B5b - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  cin  |  s  cout
+ 10 ns  0  0  0  |  0  0
+ 20 ns  1  1  0  |  2  0
+ 30 ns  100  27  0  |  127  0
+ 40 ns  127  1  0  |  128  0
+ 50 ns  255  1  0  |  0  1
+ 60 ns  200  100  1  |  45  1
+ 70 ns  15  1  0  |  16  0
+ 80 ns  240  16  0  |  0  1
+ 90 ns  128  128  0  |  0  1
+100 ns  255  255  1  |  255  1
+110 ns  85  170  1  |  0  1
+120 ns  99  99  0  |  198  0
+tb/tb_B5b.v:35: $finish called at 120000 (1ps)

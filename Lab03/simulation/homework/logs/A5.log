@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_A5.vcd opened for output.
+Exercise A5 - student: Van Thao Minh, ID: EEEEIU22097
+  time  x1  x2  x3  x4  |  z1
+ 10 ns  0  0  0  0  |  1
+ 20 ns  0  0  0  1  |  0
+ 30 ns  0  0  1  0  |  1
+ 40 ns  0  0  1  1  |  1
+ 50 ns  0  1  0  0  |  0
+ 60 ns  0  1  0  1  |  0
+ 70 ns  0  1  1  0  |  0
+ 80 ns  0  1  1  1  |  0
+ 90 ns  1  0  0  0  |  1
+100 ns  1  0  0  1  |  0
+110 ns  1  0  1  0  |  0
+120 ns  1  0  1  1  |  1
+130 ns  1  1  0  0  |  1
+140 ns  1  1  0  1  |  1
+150 ns  1  1  1  0  |  0
+160 ns  1  1  1  1  |  1
+tb/tb_A5.v:23: $finish called at 160000 (1ps)

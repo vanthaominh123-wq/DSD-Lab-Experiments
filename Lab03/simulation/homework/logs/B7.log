@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_B7.vcd opened for output.
+Exercise B7 - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  c0  |  s  c4
+ 10 ns  0  0  0  |  0  0
+ 20 ns  1  1  0  |  2  0
+ 30 ns  5  3  0  |  8  0
+ 40 ns  7  8  0  |  15  0
+ 50 ns  9  6  1  |  0  1
+ 60 ns  15  1  0  |  0  1
+ 70 ns  8  8  0  |  0  1
+ 80 ns  15  15  1  |  15  1
+ 90 ns  10  5  0  |  15  0
+100 ns  12  3  1  |  0  1
+110 ns  6  9  1  |  0  1
+120 ns  15  0  1  |  0  1
+130 ns  3  12  0  |  15  0
+140 ns  11  7  0  |  2  1
+150 ns  4  4  1  |  9  0
+160 ns  13  14  1  |  12  1
+tb/tb_B7.v:39: $finish called at 160000 (1ps)

@@ -1,0 +1,12 @@
+VCD info: dumpfile tb_A6.vcd opened for output.
+Exercise A6 - student: Van Thao Minh, ID: EEEEIU22097
+  time  a  b  c  |  z_gl  z_udp
+ 10 ns  0  0  0  |  0  0
+ 20 ns  0  0  1  |  0  0
+ 30 ns  0  1  0  |  0  0
+ 40 ns  0  1  1  |  1  1
+ 50 ns  1  0  0  |  0  0
+ 60 ns  1  0  1  |  1  1
+ 70 ns  1  1  0  |  1  1
+ 80 ns  1  1  1  |  1  1
+tb/tb_A6.v:24: $finish called at 80000 (1ps)

@@ -1,0 +1,64 @@
+Reading pref.tcl
+
+# 2020.1
+
+# do sim/modelsim_vhdl.do
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:27:50 on Dec 20,2026
+# vcom -2008 rtl/seq1011_moore_vhd.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity seq1011_moore_vhd
+# -- Compiling architecture rtl of seq1011_moore_vhd
+# End time: 16:27:50 on Dec 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 16:27:50 on Dec 20,2026
+# vlog rtl/lab3_common.v rtl/key_pulse.v rtl/lab3_ex2.v rtl/lab3_ex2_vhdl.v tb/tb_ex2_vhdl.v 
+# -- Compiling module hex7seg
+# -- Compiling module tick_gen
+# -- Compiling module key_pulse
+# -- Compiling module seq1011_moore
+# -- Compiling module seq1011_mealy
+# -- Compiling module lab3_ex2
+# -- Compiling module lab3_ex2_vhdl
+# -- Compiling module tb_ex2_vhdl
+# 
+# Top level modules:
+# 	tick_gen
+# 	lab3_ex2
+# 	tb_ex2_vhdl
+# End time: 16:27:50 on Dec 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -c tb_ex2_vhdl 
+# Start time: 16:27:50 on Dec 20,2026
+# Loading work.tb_ex2_vhdl
+# Loading work.lab3_ex2_vhdl
+# Loading work.key_pulse
+# Loading work.seq1011_mealy
+# Loading work.hex7seg
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.seq1011_moore_vhd(rtl)
+# Lab 3 Ex2 VHDL Moore - student: Van Thao Minh, ID: EEEEIU22097
+#   bit  1 x=1 | VHDL Moore st=1 z=0 | Mealy st=1 z=0
+#   bit  2 x=0 | VHDL Moore st=2 z=0 | Mealy st=2 z=0
+#   bit  3 x=1 | VHDL Moore st=3 z=0 | Mealy st=3 z=1
+#   bit  4 x=1 | VHDL Moore st=4 z=1 | Mealy st=1 z=0
+#   bit  5 x=0 | VHDL Moore st=2 z=0 | Mealy st=2 z=0
+#   bit  6 x=1 | VHDL Moore st=3 z=0 | Mealy st=3 z=1
+#   bit  7 x=1 | VHDL Moore st=4 z=1 | Mealy st=1 z=0
+#   bit  8 x=1 | VHDL Moore st=1 z=0 | Mealy st=1 z=0
+#   bit  9 x=0 | VHDL Moore st=2 z=0 | Mealy st=2 z=0
+#   bit 10 x=1 | VHDL Moore st=3 z=0 | Mealy st=3 z=1
+#   bit 11 x=1 | VHDL Moore st=4 z=1 | Mealy st=1 z=0
+#   hits = 3, history = 10111011
+# RESULT 0 errors -> PASS
+# ** Note: $finish    : tb/tb_ex2_vhdl.v(28)
+#    Time: 2751 ns  Iteration: 0  Instance: /tb_ex2_vhdl
+# End time: 16:27:50 on Dec 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

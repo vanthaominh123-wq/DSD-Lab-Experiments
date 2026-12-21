@@ -1,0 +1,12 @@
+VCD info: dumpfile tb_D1.vcd opened for output.
+Exercise D1 - student: Van Thao Minh, ID: EEEEIU22097
+ 10 ns  s=0 r=0 (sn=1 rn=1) | NOR: q=x qn=x | NAND: q=x qn=x  power-up
+ 20 ns  s=1 r=0 (sn=0 rn=1) | NOR: q=1 qn=0 | NAND: q=1 qn=0  set
+ 30 ns  s=0 r=0 (sn=1 rn=1) | NOR: q=1 qn=0 | NAND: q=1 qn=0  hold
+ 40 ns  s=0 r=1 (sn=1 rn=0) | NOR: q=0 qn=1 | NAND: q=0 qn=1  reset
+ 50 ns  s=0 r=0 (sn=1 rn=1) | NOR: q=0 qn=1 | NAND: q=0 qn=1  hold
+ 60 ns  s=1 r=0 (sn=0 rn=1) | NOR: q=1 qn=0 | NAND: q=1 qn=0  set
+ 70 ns  s=1 r=1 (sn=0 rn=0) | NOR: q=0 qn=0 | NAND: q=1 qn=1  forbidden
+ 80 ns  s=0 r=1 (sn=1 rn=0) | NOR: q=0 qn=1 | NAND: q=0 qn=1  reset
+ 90 ns  s=0 r=0 (sn=1 rn=1) | NOR: q=0 qn=1 | NAND: q=0 qn=1  hold
+tb/tb_D1.v:27: $finish called at 90000 (1ps)

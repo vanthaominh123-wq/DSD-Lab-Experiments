@@ -1,0 +1,31 @@
+VCD info: dumpfile tb_A8.vcd opened for output.
+Exercise A8 - student: Van Thao Minh, ID: EEEEIU22097
+Part (a) tri-state 2:1 mux
+  time  sel i1 i0 | y
+ 10 ns   0   0  0  | 0
+ 20 ns   0   0  1  | 1
+ 30 ns   0   1  0  | 0
+ 40 ns   0   1  1  | 1
+ 50 ns   1   0  0  | 0
+ 60 ns   1   0  1  | 0
+ 70 ns   1   1  0  | 1
+ 80 ns   1   1  1  | 1
+Part (b) shared bus
+  time  en_a a  en_b b | bus
+ 90 ns    0   0    0  0 |  z
+100 ns    0   0    0  1 |  z
+110 ns    0   0    1  0 |  0
+120 ns    0   0    1  1 |  1
+130 ns    0   1    0  0 |  z
+140 ns    0   1    0  1 |  z
+150 ns    0   1    1  0 |  0
+160 ns    0   1    1  1 |  1
+170 ns    1   0    0  0 |  0
+180 ns    1   0    0  1 |  0
+190 ns    1   0    1  0 |  0
+200 ns    1   0    1  1 |  x
+210 ns    1   1    0  0 |  1
+220 ns    1   1    0  1 |  1
+230 ns    1   1    1  0 |  x
+240 ns    1   1    1  1 |  1
+tb/tb_A8.v:26: $finish called at 240000 (1ps)

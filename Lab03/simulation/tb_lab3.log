@@ -1,0 +1,212 @@
+DSD Lab 3 - tb_lab3 - student: Van Thao Minh, ID: EEEEIU22097
+H3,st,t,req,ns,ew,ped
+H5,st,store,we,addr,len,q,tick
+== EX1 synchronizer + edge detector
+  PASS  EX1 after reset: counters = 0
+H1,key_n,s1,s2,s3,pulse,pressed,presses
+W1,0,1,1,1,0,0,0
+W1,0,0,1,1,0,0,0
+W1,0,0,0,1,1,1,0
+W1,0,0,0,0,0,1,1
+W1,0,0,0,0,0,1,1
+W1,0,0,0,0,0,1,1
+W1,1,0,0,0,0,1,1
+W1,1,1,0,0,0,1,1
+W1,1,1,1,0,0,0,1
+W1,1,1,1,1,0,0,1
+W1,1,1,1,1,0,0,1
+W1,1,1,1,1,0,0,1
+W1,1,1,1,1,0,0,1
+W1,1,1,1,1,0,0,1
+  PASS  EX1 five presses -> presses = 05 (independent of duration)
+  PASS  EX1 exactly one one-clock pulse per press
+  PASS  EX1 level counter = number of clocks the key was held
+  level_cnt = 169 clocks held in total (presses = 5)
+  PASS  EX1 KEY0 clears both counters
+== EX2 sequence detector 1011 (Moore / Mealy)
+  bit  1  x=1 | Mealy z before=0 | Moore st=1 z=0 | Mealy st=1  (expected 0 1 0 1)
+  bit  2  x=0 | Mealy z before=0 | Moore st=2 z=0 | Mealy st=2  (expected 0 2 0 2)
+  bit  3  x=1 | Mealy z before=0 | Moore st=3 z=0 | Mealy st=3  (expected 0 3 0 3)
+  bit  4  x=1 | Mealy z before=1 | Moore st=4 z=1 | Mealy st=1  (expected 1 4 1 1)
+  bit  5  x=0 | Mealy z before=0 | Moore st=2 z=0 | Mealy st=2  (expected 0 2 0 2)
+  bit  6  x=1 | Mealy z before=0 | Moore st=3 z=0 | Mealy st=3  (expected 0 3 0 3)
+  bit  7  x=1 | Mealy z before=1 | Moore st=4 z=1 | Mealy st=1  (expected 1 4 1 1)
+  bit  8  x=1 | Mealy z before=0 | Moore st=1 z=0 | Mealy st=1  (expected 0 1 0 1)
+  bit  9  x=0 | Mealy z before=0 | Moore st=2 z=0 | Mealy st=2  (expected 0 2 0 2)
+  bit 10  x=1 | Mealy z before=0 | Moore st=3 z=0 | Mealy st=3  (expected 0 3 0 3)
+  bit 11  x=1 | Mealy z before=1 | Moore st=4 z=1 | Mealy st=1  (expected 1 4 1 1)
+  PASS  EX2 HEX5-4 = 03 detections
+  PASS  EX2 LEDR[7:0] = 1011 1011
+== EX3 traffic-light controller (CLK_HZ = 20: 1 s = 20 clocks)
+  PASS  EX3 after reset: state 0 (NS green), HEX0 = 8
+W3,0,8,0,001,100,0
+W3,0,7,0,001,100,0
+W3,0,6,0,001,100,0
+W3,0,5,0,001,100,0
+W3,0,4,0,001,100,0
+W3,0,3,0,001,100,0
+W3,0,2,0,001,100,0
+W3,0,1,0,001,100,0
+W3,1,2,0,010,100,0
+W3,1,1,0,010,100,0
+W3,2,1,0,100,100,0
+W3,3,8,0,100,001,0
+W3,3,7,0,100,001,0
+W3,3,6,0,100,001,0
+W3,3,5,0,100,001,0
+W3,3,4,0,100,001,0
+W3,3,3,0,100,001,0
+W3,3,2,0,100,001,0
+W3,3,1,0,100,001,0
+W3,4,2,0,100,010,0
+W3,4,1,0,100,010,0
+W3,5,1,0,100,100,0
+  phases: 0(8 s) 1(2 s) 2(1 s) 3(8 s) 4(2 s) 5(1 s)
+  PASS  EX3 full cycle 0-1-2-3-4-5 with 8, 2, 1, 8, 2, 1 s (22 s)
+W3,0,8,0,001,100,0
+  PASS  EX3 KEY1 in NS green: request pending (LEDG4 on)
+W3,0,7,1,001,100,0
+  PASS  EX3 at the next second HEX0 jumps from 7 to 2
+W3,0,2,1,001,100,0
+W3,0,1,1,001,100,0
+  PASS  EX3 yellow starts after 2 s, request cleared (LEDG4 off)
+  PASS  EX3 KEY1 with 2 s left in EW green: no shortening (8 s)
+  PASS  EX3 SW17 = 1: same sequence ten times faster
+  PASS  EX3 every clock: one lamp per road, never green/yellow on both
+== EX4 ROM message scroller (CLK_HZ = 16: 1 char/s = 16 clocks)
+  PASS  EX4 after reset all displays blank
+H4,step,addr,HEX7..HEX0
+W4,1,1,_______H
+W4,2,2,______HE
+W4,3,3,_____HEL
+W4,4,4,____HELL
+W4,5,5,___HELL0
+W4,6,6,__HELL0_
+W4,7,7,_HELL0_d
+W4,8,8,HELL0_dS
+W4,9,9,ELL0_dSd
+W4,10,10,LL0_dSd_
+W4,11,11,L0_dSd_L
+W4,12,12,0_dSd_LA
+W4,13,13,_dSd_LAb
+W4,14,14,dSd_LAb3
+W4,15,15,Sd_LAb3_
+W4,16,16,d_LAb3_-
+W4,17,17,_LAb3_-_
+W4,18,18,LAb3_-_E
+W4,19,19,Ab3_-_EE
+W4,20,20,b3_-_EEE
+W4,21,21,3_-_EEEE
+W4,22,22,_-_EEEEI
+W4,23,23,-_EEEEIU
+W4,24,24,_EEEEIU2
+W4,25,25,EEEEIU22
+W4,26,26,EEEIU220
+W4,27,27,EEIU2209
+W4,28,28,EIU22097
+W4,29,29,IU22097_
+W4,30,30,U22097__
+W4,31,0,22097___
+W4,32,1,2097___H
+W4,33,2,097___HE
+  PASS  EX4 message trace printed (W4 lines)
+  PASS  EX4 after 5 characters HEX4-HEX0 = H E L L O
+  PASS  EX4 after 31 characters HEX7-3 = 2 2 0 9 7 (end of the ID), address wraps to 0
+  SW[1:0] = 0 : 16 clocks between characters
+  PASS  EX4 speed 1, 2, 4, 8 characters per second
+  SW[1:0] = 1 : 8 clocks between characters
+  PASS  EX4 speed 1, 2, 4, 8 characters per second
+  SW[1:0] = 2 : 4 clocks between characters
+  PASS  EX4 speed 1, 2, 4, 8 characters per second
+  SW[1:0] = 3 : 2 clocks between characters
+  PASS  EX4 speed 1, 2, 4, 8 characters per second
+  PASS  EX4 SW2 = 1 pauses the scrolling
+== EX5 RAM recorder (CLK_HZ = 8: 2 words/s = 4 clocks)
+  PASS  EX5 after reset: REC, len = 00, addr = 0
+W5,0,0,0,0,0,xx,0
+W5,0,0,0,0,0,xx,0
+W5,0,0,0,0,0,xx,1
+W5,0,0,0,0,0,xx,0
+W5,0,1,0,0,0,xx,0
+W5,1,0,1,0,0,xx,0
+W5,0,0,0,1,1,xx,1
+W5,0,0,0,1,1,xx,0
+W5,0,0,0,1,1,xx,0
+W5,0,0,0,1,1,xx,0
+W5,0,0,0,1,1,xx,1
+W5,0,0,0,1,1,xx,0
+W5,0,0,0,1,1,xx,0
+W5,0,0,0,1,1,xx,0
+W5,0,0,0,1,1,xx,1
+W5,0,0,0,1,1,xx,0
+W5,0,0,0,1,1,xx,0
+W5,0,0,0,1,1,xx,0
+W5,0,1,0,1,1,xx,1
+W5,1,0,1,1,1,xx,0
+W5,0,0,0,2,2,xx,0
+W5,0,0,0,2,2,xx,0
+W5,0,0,0,2,2,xx,1
+W5,0,0,0,2,2,xx,0
+W5,0,0,0,2,2,xx,0
+W5,0,0,0,2,2,xx,0
+W5,0,0,0,2,2,xx,1
+W5,0,0,0,2,2,xx,0
+W5,0,0,0,2,2,xx,0
+W5,0,0,0,2,2,xx,0
+W5,0,0,0,2,2,xx,1
+W5,0,0,0,2,2,xx,0
+W5,0,1,0,2,2,xx,0
+W5,1,0,1,2,2,xx,0
+W5,0,0,0,3,3,xx,1
+W5,0,0,0,3,3,xx,0
+W5,0,0,0,3,3,xx,0
+W5,0,0,0,3,3,xx,0
+W5,0,0,0,3,3,xx,1
+W5,0,0,0,3,3,xx,0
+W5,0,0,0,3,3,xx,0
+W5,0,0,0,3,3,xx,0
+  PASS  EX5 three words stored: len = 03, address = 3
+  PASS  EX5 we is high for exactly one clock per store
+W5,0,0,0,3,3,xx,1
+W5,2,0,0,0,3,xx,0
+W5,2,0,0,0,3,3c,0
+  PASS  EX5 SW17 = 1: PLAY (LEDG1 on)
+W5,2,0,0,0,3,3c,0
+W5,2,0,0,0,3,3c,1
+W5,2,0,0,1,3,3c,0
+W5,2,0,0,1,3,a5,0
+W5,2,0,0,1,3,a5,0
+W5,2,0,0,1,3,a5,1
+W5,2,0,0,2,3,a5,0
+W5,2,0,0,2,3,81,0
+W5,2,0,0,2,3,81,0
+W5,2,0,0,2,3,81,1
+W5,2,0,0,0,3,81,0
+W5,2,0,0,0,3,3c,0
+W5,2,0,0,0,3,3c,0
+W5,2,0,0,0,3,3c,1
+W5,2,0,0,1,3,3c,0
+W5,2,0,0,1,3,a5,0
+W5,2,0,0,1,3,a5,0
+W5,2,0,0,1,3,a5,1
+W5,2,0,0,2,3,a5,0
+W5,2,0,0,2,3,81,0
+W5,2,0,0,2,3,81,0
+W5,2,0,0,2,3,81,1
+W5,2,0,0,0,3,81,0
+W5,2,0,0,0,3,3c,0
+W5,2,0,0,0,3,3c,0
+W5,2,0,0,0,3,3c,1
+  played: 3c a5 81 3c a5 81 3c
+  PASS  EX5 playback 3C A5 81 3C ... in a loop
+  PASS  EX5 one more word: len = 04
+  played: a5 81 0f 3c a5 81 0f 3c a5
+  PASS  EX5 playback 3C A5 81 0F 3C ...
+  PASS  EX5 len = 16 (10 hex): LEDG2 full
+  PASS  EX5 further KEY1 presses are ignored when full
+  PASS  EX5 KEY0 clears the memory (len = 00)
+  PASS  EX5 PLAY is not entered with an empty memory
+  PASS  EX5 read-first: during the write dout shows the OLD word 3C
+  PASS  EX5 the new word 55 is read back
+RESULT 0 errors -> PASS
+tb/tb_lab3.v:290: $finish called at 55230000 (1ps)

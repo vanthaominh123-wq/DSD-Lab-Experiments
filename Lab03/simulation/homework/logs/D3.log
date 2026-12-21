@@ -1,0 +1,38 @@
+VCD info: dumpfile tb_D3.vcd opened for output.
+Exercise D3 - student: Van Thao Minh, ID: EEEEIU22097
+  0 ns  clk=0 d=0 | flip-flop q=x | latch q=x
+ 10 ns  clk=1 d=0 | flip-flop q=x | latch q=x
+ 13 ns  clk=1 d=1 | flip-flop q=0 | latch q=0
+ 15 ns  clk=1 d=1 | flip-flop q=0 | latch q=1
+ 17 ns  clk=1 d=0 | flip-flop q=0 | latch q=1
+ 20 ns  clk=0 d=0 | flip-flop q=0 | latch q=1
+ 21 ns  clk=0 d=0 | flip-flop q=0 | latch q=0
+ 27 ns  clk=0 d=1 | flip-flop q=0 | latch q=0
+ 30 ns  clk=1 d=1 | flip-flop q=0 | latch q=0
+ 32 ns  clk=1 d=1 | flip-flop q=1 | latch q=1
+ 40 ns  clk=0 d=1 | flip-flop q=1 | latch q=1
+ 47 ns  clk=0 d=0 | flip-flop q=1 | latch q=1
+ 50 ns  clk=1 d=0 | flip-flop q=1 | latch q=1
+ 52 ns  clk=1 d=1 | flip-flop q=1 | latch q=1
+ 53 ns  clk=1 d=1 | flip-flop q=1 | latch q=0
+ 54 ns  clk=1 d=1 | flip-flop q=1 | latch q=1
+ 55 ns  clk=1 d=0 | flip-flop q=0 | latch q=1
+ 59 ns  clk=1 d=0 | flip-flop q=0 | latch q=0
+ 60 ns  clk=0 d=0 | flip-flop q=0 | latch q=0
+ 70 ns  clk=1 d=0 | flip-flop q=0 | latch q=0
+ 77 ns  clk=1 d=1 | flip-flop q=0 | latch q=0
+ 79 ns  clk=1 d=1 | flip-flop q=0 | latch q=1
+ 80 ns  clk=0 d=1 | flip-flop q=0 | latch q=1
+ 90 ns  clk=1 d=1 | flip-flop q=0 | latch q=1
+ 92 ns  clk=1 d=1 | flip-flop q=1 | latch q=1
+100 ns  clk=0 d=1 | flip-flop q=1 | latch q=1
+110 ns  clk=1 d=1 | flip-flop q=1 | latch q=1
+117 ns  clk=1 d=0 | flip-flop q=1 | latch q=1
+120 ns  clk=0 d=0 | flip-flop q=1 | latch q=1
+121 ns  clk=0 d=0 | flip-flop q=1 | latch q=0
+130 ns  clk=1 d=0 | flip-flop q=1 | latch q=0
+133 ns  clk=1 d=0 | flip-flop q=0 | latch q=0
+140 ns  clk=0 d=0 | flip-flop q=0 | latch q=0
+150 ns  clk=1 d=0 | flip-flop q=0 | latch q=0
+--
+tb/tb_D3.v:29: $finish called at 157000 (1ps)

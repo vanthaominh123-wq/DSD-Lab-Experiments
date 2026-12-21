@@ -1,0 +1,27 @@
+D4: d and clk change together at 30 ns (internal nets of dff_gl) - Van Thao Minh, EEEEIU22097
+    0 ns clk=0 d=0 | n1=x n2=x n3=x n4=x | q=x qn=x
+    1 ns clk=0 d=0 | n1=x n2=1 n3=1 n4=1 | q=x qn=1
+    2 ns clk=0 d=0 | n1=0 n2=1 n3=1 n4=1 | q=0 qn=1
+   30 ns clk=1 d=1 | n1=0 n2=1 n3=1 n4=1 | q=0 qn=1
+   31 ns clk=1 d=1 | n1=0 n2=1 n3=0 n4=0 | q=0 qn=1
+   32 ns clk=1 d=1 | n1=1 n2=1 n3=1 n4=1 | q=0 qn=1
+   33 ns clk=1 d=1 | n1=0 n2=0 n3=0 n4=0 | q=0 qn=1
+   34 ns clk=1 d=1 | n1=1 n2=1 n3=1 n4=1 | q=1 qn=1
+   35 ns clk=1 d=1 | n1=0 n2=0 n3=0 n4=0 | q=0 qn=0
+   36 ns clk=1 d=1 | n1=1 n2=1 n3=1 n4=1 | q=1 qn=1
+   37 ns clk=1 d=1 | n1=0 n2=0 n3=0 n4=0 | q=0 qn=0
+   38 ns clk=1 d=1 | n1=1 n2=1 n3=1 n4=1 | q=1 qn=1
+   39 ns clk=1 d=1 | n1=0 n2=0 n3=0 n4=0 | q=0 qn=0
+   40 ns clk=1 d=1 | n1=1 n2=1 n3=1 n4=1 | q=1 qn=1
+   41 ns clk=1 d=1 | n1=0 n2=0 n3=0 n4=0 | q=0 qn=0
+   42 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=1 | q=1 qn=1
+   43 ns clk=0 d=1 | n1=0 n2=1 n3=1 n4=0 | q=0 qn=0
+   44 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=0 | q=1 qn=1
+   45 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=0 | q=0 qn=0
+   46 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=0 | q=1 qn=1
+   47 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=0 | q=0 qn=0
+   48 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=0 | q=1 qn=1
+   49 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=0 | q=0 qn=0
+   50 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=0 | q=1 qn=1
+   51 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=0 | q=0 qn=0
+   52 ns clk=0 d=1 | n1=1 n2=1 n3=1 n4=0 | q=1 qn=1

@@ -1,0 +1,13 @@
+VCD info: dumpfile tb_D2.vcd opened for output.
+Exercise D2 - student: Van Thao Minh, ID: EEEEIU22097
+ 10 ns  en=1 | s=0 r=1 -> q=0 | d=0 -> q=0 qn=1
+ 20 ns  en=1 | s=1 r=0 -> q=1 | d=1 -> q=1 qn=0
+ 30 ns  en=1 | s=0 r=0 -> q=1 | d=0 -> q=0 qn=1
+ 40 ns  en=1 | s=0 r=0 -> q=1 | d=1 -> q=1 qn=0
+ 50 ns  en=0 | s=0 r=1 -> q=1 | d=0 -> q=1 qn=0
+ 60 ns  en=0 | s=1 r=0 -> q=1 | d=1 -> q=1 qn=0
+ 70 ns  en=0 | s=0 r=1 -> q=1 | d=0 -> q=1 qn=0
+ 80 ns  en=1 | s=0 r=1 -> q=0 | d=0 -> q=0 qn=1
+ 90 ns  en=1 | s=0 r=0 -> q=0 | d=1 -> q=1 qn=0
+100 ns  en=0 | s=0 r=0 -> q=0 | d=0 -> q=1 qn=0
+tb/tb_D2.v:28: $finish called at 100000 (1ps)

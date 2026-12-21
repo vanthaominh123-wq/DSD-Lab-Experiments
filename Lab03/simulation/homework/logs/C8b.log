@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_C8b.vcd opened for output.
+Exercise C8b - student: Van Thao Minh, ID: EEEEIU22097
+  time  d  |  y  v
+ 10 ns  0000  |  00  0
+ 20 ns  0001  |  00  1
+ 30 ns  0010  |  01  1
+ 40 ns  0011  |  01  1
+ 50 ns  0100  |  10  1
+ 60 ns  0101  |  10  1
+ 70 ns  0110  |  10  1
+ 80 ns  0111  |  10  1
+ 90 ns  1000  |  11  1
+100 ns  1001  |  11  1
+110 ns  1010  |  11  1
+120 ns  1011  |  11  1
+130 ns  1100  |  11  1
+140 ns  1101  |  11  1
+150 ns  1110  |  11  1
+160 ns  1111  |  11  1
+tb/tb_C8b.v:24: $finish called at 160000 (1ps)

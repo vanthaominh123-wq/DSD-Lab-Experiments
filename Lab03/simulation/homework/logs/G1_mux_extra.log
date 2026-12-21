@@ -1,0 +1,39 @@
+=== with the fixed code (design/G1_lab1_fixed.v)
+G1 extra mux test - student: Van Thao Minh, ID: EEEEIU22097
+  in=0001 s=00 | y=1  expected 1
+  in=0001 s=01 | y=0  expected 0
+  in=0001 s=10 | y=0  expected 0
+  in=0001 s=11 | y=0  expected 0
+  in=0010 s=00 | y=0  expected 0
+  in=0010 s=01 | y=1  expected 1
+  in=0010 s=10 | y=0  expected 0
+  in=0010 s=11 | y=0  expected 0
+  in=0100 s=00 | y=0  expected 0
+  in=0100 s=01 | y=0  expected 0
+  in=0100 s=10 | y=1  expected 1
+  in=0100 s=11 | y=0  expected 0
+  in=1000 s=00 | y=0  expected 0
+  in=1000 s=01 | y=0  expected 0
+  in=1000 s=10 | y=0  expected 0
+  in=1000 s=11 | y=1  expected 1
+  errors = 0
+
+=== with the select-line bug still in it (sim/G1_silent_bugs.v)
+G1 extra mux test - student: Van Thao Minh, ID: EEEEIU22097
+  in=0001 s=00 | y=1  expected 1
+  in=0001 s=01 | y=0  expected 0
+  in=0001 s=10 | y=0  expected 0
+  in=0001 s=11 | y=0  expected 0
+  in=0010 s=00 | y=0  expected 0
+  in=0010 s=01 | y=0  expected 1
+  in=0010 s=10 | y=1  expected 0
+  in=0010 s=11 | y=0  expected 0
+  in=0100 s=00 | y=0  expected 0
+  in=0100 s=01 | y=1  expected 0
+  in=0100 s=10 | y=0  expected 1
+  in=0100 s=11 | y=0  expected 0
+  in=1000 s=00 | y=0  expected 0
+  in=1000 s=01 | y=0  expected 0
+  in=1000 s=10 | y=0  expected 0
+  in=1000 s=11 | y=1  expected 1
+  errors = 4

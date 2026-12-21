@@ -1,0 +1,20 @@
+VCD info: dumpfile tb_C6b.vcd opened for output.
+Exercise C6b - student: Van Thao Minh, ID: EEEEIU22097
+  time  en  a  |  y
+ 10 ns  0  000  |  00000000
+ 20 ns  0  001  |  00000000
+ 30 ns  0  010  |  00000000
+ 40 ns  0  011  |  00000000
+ 50 ns  0  100  |  00000000
+ 60 ns  0  101  |  00000000
+ 70 ns  0  110  |  00000000
+ 80 ns  0  111  |  00000000
+ 90 ns  1  000  |  00000001
+100 ns  1  001  |  00000010
+110 ns  1  010  |  00000100
+120 ns  1  011  |  00001000
+130 ns  1  100  |  00010000
+140 ns  1  101  |  00100000
+150 ns  1  110  |  01000000
+160 ns  1  111  |  10000000
+tb/tb_C6b.v:24: $finish called at 160000 (1ps)

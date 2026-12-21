@@ -1,0 +1,18 @@
+VCD info: dumpfile tb_E3.vcd opened for output.
+Exercise E3 - student: Van Thao Minh, ID: EEEEIU22097
+  time  mode din  sr_in sl_in | q
+ 40 ns   11  1011   0     0   | 1011
+ 60 ns   01  1011   0     0   | 0101
+ 80 ns   01  1011   0     0   | 0010
+100 ns   01  1011   1     0   | 1001
+120 ns   00  1011   1     0   | 1001
+140 ns   10  1011   1     1   | 0011
+160 ns   10  1011   1     1   | 0111
+180 ns   10  1011   1     0   | 1110
+200 ns   00  1011   1     0   | 1110
+220 ns   11  0110   1     0   | 0110
+240 ns   10  0110   1     0   | 1100
+260 ns   01  0110   1     0   | 1110
+280 ns   01  0110   0     0   | 0111
+300 ns   01  0110   0     0   | 0011
+tb/tb_E3.v:42: $finish called at 300000 (1ps)

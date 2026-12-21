@@ -1,0 +1,5 @@
+tb_debounce - student: Van Thao Minh, ID: EEEEIU22097  (N = 100 clocks)
+  after bouncing + stable 1 : dout = 1, output edges = 1
+  after bouncing + stable 0 : dout = 0, output edges = 2
+RESULT 0 errors -> PASS
+tb/tb_debounce.v:20: $finish called at 20750000 (1ps)

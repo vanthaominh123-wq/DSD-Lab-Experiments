@@ -1,0 +1,11 @@
+VCD info: dumpfile tb_G2.vcd opened for output.
+Exercise G2 - student: Van Thao Minh, ID: EEEEIU22097
+ 40 ns  OR  5       | acc = 0101 (5)
+ 60 ns  ADD 7       | acc = 1100 (12)
+ 80 ns  SUB 3       | acc = 1001 (9)
+100 ns  (en = 0)    | acc = 1001 (9)
+120 ns  AND 12      | acc = 1000 (8)
+140 ns  ADD 8       | acc = 0000 (0)
+160 ns  ADD 15      | acc = 1111 (15)
+180 ns  SUB 15      | acc = 0000 (0)
+tb/tb_G2.v:37: $finish called at 180000 (1ps)

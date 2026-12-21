@@ -1,0 +1,22 @@
+VCD info: dumpfile tb_G1.vcd opened for output.
+Exercise G1 - student: Van Thao Minh, ID: EEEEIU22097
+  a b cin | STRU s c | BH1 s c
+  0 0  0  |      0 0 |     0 0
+  0 0  1  |      1 0 |     1 0
+  0 1  0  |      1 0 |     1 0
+  0 1  1  |      0 1 |     0 1
+  1 0  0  |      1 0 |     1 0
+  1 0  1  |      0 1 |     0 1
+  1 1  0  |      0 1 |     0 1
+  1 1  1  |      1 1 |     1 1
+  in = 0110:  s | y
+              00 | 0
+              01 | 1
+              10 | 1
+              11 | 0
+  SW2 SW1 | LEDG[6:0] = and or not nand nor xor xnor
+   0   0  | 0011101
+   0   1  | 0101010
+   1   0  | 0111010
+   1   1  | 1100001
+tb/tb_G1.v:31: $finish called at 160000 (1ps)
