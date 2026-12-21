@@ -9,7 +9,7 @@ Digital System Design Laboratory Experiments
 | **Course** | Digital System Design Laboratory |
 | **Instructor** | Vo Minh Thanh, M.Eng (School of Electrical Engineering) |
 | **Semester** | `<SEMESTER - to be filled in>` |
-| **GitHub username** | `<GITHUB-USERNAME - to be filled in>` |
+| **GitHub username** | [vanthaominh123-wq](https://github.com/vanthaominh123-wq) |
 | **FPGA board** | Terasic DE2-115 (Intel Cyclone IV E, EP4CE115F29C7) |
 | **Tools** | Intel Quartus Prime Lite 20.1, Icarus Verilog, ModelSim, GTKWave |
 
