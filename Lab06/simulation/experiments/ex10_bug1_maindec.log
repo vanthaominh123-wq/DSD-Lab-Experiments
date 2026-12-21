@@ -1,0 +1,25 @@
+ERROR instr 9: pc=00000000 expected 00000028
+ERROR pc 00000028: reg write $2=00000005, expected kind 1 $4=00000001
+ERROR instr 10: pc=00000004 expected 0000002c
+ERROR pc 0000002c: reg write $3=0000000c, expected kind 1 $7=0000000c
+ERROR instr 11: pc=00000008 expected 00000030
+ERROR pc 00000030: reg write $7=00000003, expected kind 1 $7=00000007
+ERROR instr 12: pc=0000000c expected 00000034
+ERROR pc 00000034: reg write $4=00000007, expected kind 2 $80=00000007
+ERROR instr 13: pc=00000010 expected 00000038
+ERROR pc 00000038: reg write $5=00000004, expected kind 1 $2=00000007
+ERROR pc 00000038: 4 cycles, expected 5
+ERROR instr 14: pc=00000014 expected 0000003c
+ERROR pc 0000003c: reg write $5=0000000b, expected kind 0 $0=00000000
+ERROR pc 0000003c: 4 cycles, expected 3
+ERROR pc 0000003c: 1 writes, expected 0
+ERROR instr 15: pc=00000018 expected 00000044
+ERROR pc 00000044: 3 cycles, expected 4
+ERROR pc 00000044: 0 writes, expected 1
+ERROR: $2 = 00000005, expected 00000007
+ERROR: $4 = 00000007, expected 00000001
+ERROR: $7 = 00000003, expected 00000007
+ERROR: mem[80] = xxxxxxxx, expected 00000007
+ERROR: mem[84] = xxxxxxxx, expected 00000007
+16 instructions, 61 cycles, CPI = 3.812
+23 errors -> FAIL

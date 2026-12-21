@@ -1,0 +1,3 @@
+rtype    8 words, 8 instructions executed, 32 cycles, CPI = 4.000
+memtest  8 words, 8 instructions executed, 34 cycles, CPI = 4.250
+fpga     19 words, 16 instructions executed, 62 cycles, CPI = 3.875

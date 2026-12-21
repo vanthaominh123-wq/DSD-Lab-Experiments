@@ -1,0 +1,27 @@
+---- tb_lab_tables (Labs 0-5, 9)
+lab tables: 35 rows, 0 errors -> PASS
+---- tb_board_lab6
+board tables: 0 errors -> PASS
+---- tb_board_lab6_memtest
+board tables: 0 errors -> PASS
+---- tb_board_lab6_ori
+board tables: 0 errors -> PASS
+---- exercises (sim/experiments)
+181
+---- Lab 12: ext_ori/run_ori.sh
+maindec FSM (ori): 0 errors -> PASS
+ori_test               0 errors -> PASS: all instructions work
+reg_main               0 errors -> PASS: all instructions work
+reg_rtype              0 errors -> PASS: all instructions work
+reg_memtest            0 errors -> PASS: all instructions work
+reg_fpga               0 errors -> PASS: all instructions work
+reg_myprog             0 errors -> PASS: all instructions work
+m1_signext             18 errors -> FAIL
+m2_aluop_add           2 errors -> FAIL
+m3_regdst              22 errors -> FAIL
+m4_aludec              25 errors -> FAIL
+m2 in tb_maindec_ori   maindec FSM (ori): 1 errors -> FAIL
+m3 in tb_maindec_ori   maindec FSM (ori): 1 errors -> FAIL
+---- Lab 11 advanced: clock enable (ext_ce)
+board tables: 0 errors -> PASS
+board tables: 0 errors -> PASS

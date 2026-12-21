@@ -1,0 +1,33 @@
+Test 1 - step mode (run = 0):
+ok  press  0: LEDR[3:0] = S0   PC = 0000  IR = 00000000
+ok  press  1: LEDR[3:0] = S1   PC = 0004  IR = 20020005
+ok  press  2: LEDR[3:0] = S9   PC = 0004  IR = 20020005
+ok  press  3: LEDR[3:0] = S10  PC = 0004  IR = 20020005
+ok  press  4: LEDR[3:0] = S0   PC = 0004  IR = 20020005
+ok  R[2]         = 00000005
+ok  press  5: LEDR[3:0] = S1   PC = 0008  IR = 2003000c
+ok  press  6: LEDR[3:0] = S9   PC = 0008  IR = 2003000c
+ok  press  7: LEDR[3:0] = S10  PC = 0008  IR = 2003000c
+ok  press  8: LEDR[3:0] = S0   PC = 0008  IR = 2003000c
+ok  R[3]         = 0000000c
+ok  press  9: LEDR[3:0] = S1   PC = 000c  IR = 2067fff7
+ok  press 10: LEDR[3:0] = S9   PC = 000c  IR = 2067fff7
+ok  press 11: LEDR[3:0] = S10  PC = 000c  IR = 2067fff7
+ok  press 12: LEDR[3:0] = S0   PC = 000c  IR = 2067fff7
+ok  R[7]         = 00000003
+ok  press 13: LEDR[3:0] = S1   PC = 0010  IR = 00e22025
+ok  press 14: LEDR[3:0] = S6   PC = 0010  IR = 00e22025
+ok  press 15: LEDR[3:0] = S7   PC = 0010  IR = 00e22025
+ok  press 16: LEDR[3:0] = S0   PC = 0010  IR = 00e22025
+ok  R[4]         = 00000007
+ok  cycles       = 00000010
+Test 2 - run mode (run = 1):
+done LED on at cycle counter = 62
+ok  R[2]         = 00000007
+ok  R[7]         = 00000007
+ok  R[5]         = 0000000b
+ok  Mem[80]      = 00000007
+ok  Mem[84]      = 00000007
+ok  PC at end  = 0000004c (halt loop)
+ok  IR (j halt)  = 08000012
+board tables: 0 errors -> PASS

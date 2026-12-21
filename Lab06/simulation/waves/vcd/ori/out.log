@@ -1,0 +1,7 @@
+VCD info: dumpfile wave.vcd opened for output.
+WARNING: ../../../../src/mem.v:12: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: ../../../../tb/tb_top.v:24: $readmemh(cpu_expected.tv): Not enough words in the file for the requested range [0:1023].
+WARNING: ../../../../tb/tb_top.v:26: $readmemh(cpu_mem.tv): Not enough words in the file for the requested range [0:63].
+13 instructions, 51 cycles, CPI = 3.923
+0 errors -> PASS: all instructions work
+../../../../tb/tb_top.v:87: $finish called at 535 (1s)

@@ -1,0 +1,9 @@
+Test 2 - run mode (run = 1):
+done LED on at cycle counter = 34
+ok  Mem[80]      = 0000000c
+ok  Mem[84]      = 00000007
+ok  Mem[88]      = 00000005
+ok  R[4]         = 0000000c
+ok  R[5]         = 00000005
+ok  R[6]         = 00000007
+board tables: 0 errors -> PASS

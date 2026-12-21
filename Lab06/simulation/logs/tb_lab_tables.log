@@ -1,0 +1,36 @@
+ok  lab0 sw=00 0000 0000              digits 0000  leds 0000000000
+ok  lab0 sw=10 1010 0101              digits 02a5  leds 1010100101
+ok  lab0 sw=11 1111 1111              digits 03ff  leds 1111111111
+ok  lab1 s=00 d=11 10 01 00           digits 0000  leds 0000000000
+ok  lab1 s=01 d=11 10 01 00           digits 0001  leds 0000000001
+ok  lab1 s=10 d=11 10 01 00           digits 0002  leds 0000000010
+ok  lab1 s=11 d=11 10 01 00           digits 0003  leds 0000000011
+ok  lab1 s=10 d=00 01 10 11           digits 0001  leds 0000000001
+ok  lab2 press reset                  digits 0000  leds x000000000
+ok  lab2 en=1 sw=56, step             digits 0056  leds 1001010110
+ok  lab2 en=0 sw=FF, step (hold)      digits 0056  leds 0001010110
+ok  lab2 en=1 sw=FF, step             digits 00ff  leds 1011111111
+ok  lab2 press reset                  digits 0000  leds 1000000000
+ok  lab3 5 + 3                        digits 0008  leds 0000001000
+ok  lab3 3 - 5                        digits fffe  leds 0000001110
+ok  lab3 5 - 5 (Zero)                 digits 0000  leds 1000000000
+ok  lab3 slt(-2, 1)                   digits 0001  leds 0000000001
+ok  lab3 3 | -4                       digits ffff  leds 0000001111
+ok  lab4 $3 <- 21, step               digits 0015  leds 0000010101
+ok  lab4 $4 <- 7, step                digits 0007  leds 0000000111
+ok  lab4 show $3, no press            digits 0015  leds 0000010101
+ok  lab4 $0 <- 9, step                digits 0000  leds 0000000000
+ok  lab5 word 0 low                   digits 0005  leds 0000000000
+ok  lab5 word 0 high                  digits 2002  leds 0000000000
+ok  lab5 word 2 low                   digits fff7  leds 0000000010
+ok  lab5 word 6 high                  digits 10a7  leds 0000000110
+ok  lab5 word 17 low                  digits 0054  leds 0000010001
+ok  lab9 lw  reset  S0                digits 0010  leds 1010000000
+ok  lab9 lw  press 1  S1              digits 1030  leds 0000000001
+ok  lab9 lw  press 2  S2              digits 2020  leds 0000100010
+ok  lab9 lw  press 3  S3 (IorD)       digits 3100  leds 0000000011
+ok  lab9 lw  press 4  S4              digits 4080  leds 0001000100
+ok  lab9 lw  press 5  S0              digits 0010  leds 1010000000
+ok  lab9 beq press 1,2  S8            digits 8005  leds 0000111000
+ok  lab9 j   press 1,2  S11           digits b008  leds 1000001011
+lab tables: 35 rows, 0 errors -> PASS

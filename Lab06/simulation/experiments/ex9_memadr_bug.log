@@ -1,0 +1,23 @@
+lw  : 5 cycles checked
+ERROR   sw: cycle 3 state S3 expected S5
+sw  : 4 cycles checked
+ERROR    R: cycle 0 state S4 expected S0
+ERROR    R: cycle 1 state S0 expected S1
+ERROR    R: cycle 2 state S1 expected S6
+ERROR    R: cycle 3 state S6 expected S7
+R   : 4 cycles checked
+ERROR  beq: cycle 0 state S7 expected S0
+ERROR  beq: cycle 1 state S0 expected S1
+ERROR  beq: cycle 2 state S1 expected S8
+beq : 3 cycles checked
+ERROR addi: cycle 0 state S9 expected S0
+ERROR addi: cycle 1 state S10 expected S1
+ERROR addi: cycle 2 state S0 expected S9
+ERROR addi: cycle 3 state S1 expected S10
+addi: 4 cycles checked
+ERROR    j: cycle 0 state S11 expected S0
+ERROR    j: cycle 1 state S0 expected S1
+ERROR    j: cycle 2 state S1 expected S11
+j   : 3 cycles checked
+ERROR: not back in FETCH
+maindec FSM: 16 errors -> FAIL
