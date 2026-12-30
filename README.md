@@ -1,3 +1,22 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Văn Thảo Minh - Digital System Design Laboratory, Verilog and FPGA on the DE2-115" width="100%">
+</p>
+
+<p align="center">
+  <img alt="Verilog" src="https://img.shields.io/badge/Verilog-HDL-1f4a3b?style=for-the-badge">
+  <img alt="VHDL" src="https://img.shields.io/badge/VHDL-mixed_language-1f4a3b?style=for-the-badge">
+  <img alt="Quartus Prime 20.1" src="https://img.shields.io/badge/Quartus_Prime-20.1-1f4a3b?style=for-the-badge">
+  <img alt="Board: DE2-115" src="https://img.shields.io/badge/Board-DE2--115-d8b25a?style=for-the-badge">
+  <img alt="Labs completed: 8 of 8" src="https://img.shields.io/badge/Labs-8_of_8_completed-ff4a3d?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="#laboratory-experiments">Experiments</a> &nbsp;|&nbsp;
+  <a href="#on-the-board">On the board</a> &nbsp;|&nbsp;
+  <a href="#summary-of-results">Results</a> &nbsp;|&nbsp;
+  <a href="#repository-directory-structure">Repository structure</a>
+</p>
+
 # DSD-Lab-Experiments
 
 Digital System Design Laboratory Experiments
@@ -22,6 +41,19 @@ Digital System Design Laboratory Experiments
 - Build a 32-bit processor step by step: the single-cycle MIPS, the multicycle MIPS, the five-stage pipelined MIPS and the pipelined RISC-V processor, including hazard handling and instruction-set extensions.
 - Document the work with laboratory reports and keep it under version control with Git.
 
+## From gates to a processor
+
+```mermaid
+flowchart LR
+  A["Lab01<br/>Gates, adders, muxes"] --> B["Lab02<br/>ALU, counters, display"]
+  B --> C["Lab03<br/>FSM, ROM, RAM"]
+  C --> D["Lab04<br/>CPU building blocks"]
+  D --> E["Lab05<br/>Single-cycle MIPS"]
+  E --> F["Lab06<br/>Multicycle MIPS"]
+  F --> G["Lab07<br/>Pipelined MIPS"]
+  G --> H["Lab08<br/>Pipelined RISC-V"]
+```
+
 ## Laboratory experiments
 
 | Experiment | Title | Status |
@@ -37,12 +69,30 @@ Digital System Design Laboratory Experiments
 
 Every experiment was simulated (all testbenches PASS), compiled in Quartus for the DE2-115 and tested on the board; the board photos are in each `LabXX/evidence/` folder and the final report is in `LabXX/report/`.
 
+## On the board
+
+Photos of the DE2-115 taken during the board tests. Click a photo to open the lab.
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="Lab03/"><img src="assets/lab03.jpg" alt="Lab03 on the DE2-115 board" width="100%"></a><br><b>Lab03</b>: message scrolling from ROM</td>
+    <td align="center" width="33%"><a href="Lab04/"><img src="assets/lab04.jpg" alt="Lab04 on the DE2-115 board" width="100%"></a><br><b>Lab04</b>: ALU, <code>slt</code> result = 1</td>
+    <td align="center" width="33%"><a href="Lab05/"><img src="assets/lab05.jpg" alt="Lab05 on the DE2-115 board" width="100%"></a><br><b>Lab05</b>: <code>lui</code> + <code>ori</code> build 0x12345678</td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="Lab06/"><img src="assets/lab06.jpg" alt="Lab06 on the DE2-115 board" width="100%"></a><br><b>Lab06</b>: <code>ori</code> zero-extension: 0x0000FFFF</td>
+    <td align="center" width="33%"><a href="Lab07/"><img src="assets/lab07.jpg" alt="Lab07 on the DE2-115 board" width="100%"></a><br><b>Lab07</b>: program finished, final value 7</td>
+    <td align="center" width="33%"><a href="Lab08/"><img src="assets/lab08.jpg" alt="Lab08 on the DE2-115 board" width="100%"></a><br><b>Lab08</b>: clock 17: load-use stall, PC = 0x40</td>
+  </tr>
+</table>
+
 ## Repository directory structure
 
 ```
 DSD-Lab-Experiments/
 ├── README.md            this file
 ├── .gitignore
+├── assets/              banner and photos used in this README
 ├── Lab01/ ... Lab08/
 │   ├── README.md        experiment description and results
 │   ├── src/             Verilog/VHDL design sources, board top levels, memory files,
